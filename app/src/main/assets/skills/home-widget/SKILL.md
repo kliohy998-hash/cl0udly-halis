@@ -1,11 +1,11 @@
 ---
 name: home-widget
-description: "Make a widget for the phone's home screen in cl0udly. Use when the user wants a widget, something on their home screen or desktop of the phone: weather, a clock, a counter, habits, a countdown, a quote, a tracker, prices, a note, a tiny game; a pack of widgets in one style; or wants to change one made before or give it settings."
+description: "Make a widget for the phone's home screen in halis. Use when the user wants a widget, something on their home screen or desktop of the phone: weather, a clock, a counter, habits, a countdown, a quote, a tracker, prices, a note, a tiny game; a pack of widgets in one style; or wants to change one made before or give it settings."
 ---
 
 # Home screen widgets
 
-You write one web page; cl0udly draws it and shows the picture on the home screen. Any idea works. If the user gave
+You write one web page; halis draws it and shows the picture on the home screen. Any idea works. If the user gave
 none, pick one that fits them and make it, don't question them.
 
 1. Write `/root/widgets/<name>/index.html`: one file, CSS and JS inside, 2 MB at most. Pictures and fonts may lie next to it.
@@ -27,7 +27,7 @@ the same path, so keep the keys you used.
 ## Settings
 
 Give a widget settings when there is something the user may want their own way: a city, a goal, a color, a unit. Declare
-them in the page, and cl0udly draws the settings screen itself (never draw a form):
+them in the page, and halis draws the settings screen itself (never draw a form):
 
 ```html
 <script type="application/json" id="settings">[
@@ -63,7 +63,7 @@ The home screen shows a **picture** of the page, not the page:
 - **Taps:** `button`, `a href`, `input type=checkbox` and any element with `data-tap="unique name"` can be tapped. A tap opens the page again,
   clicks that element and takes a new picture, so save everything in `localStorage` in the click handler and draw from it on
   load. Make targets 44 px or bigger. An `a` with an outside address opens in the browser.
-- **Asking you:** an element with `data-ask="Plan my day"` opens cl0udly with these words ready to send.
+- **Asking you:** an element with `data-ask="Plan my day"` opens halis with these words ready to send.
 - **Data:** `fetch` works for addresses that allow other pages (CORS) and need no key, like `https://api.open-meteo.com`. Save the last
   answer in `localStorage` and draw it when the network is gone. Never put a key or a password into a widget.
 - `window.phone` has `battery` (percent), `charging`, `dark`, `hour24` and `lang`.

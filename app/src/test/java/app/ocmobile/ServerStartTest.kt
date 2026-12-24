@@ -18,7 +18,7 @@ import java.io.File
 @Config(application = android.app.Application::class, sdk = [34])
 class ServerStartTest {
     private fun o(s: String) = OcJson.parseToJsonElement(s) as JsonObject
-    private fun dir() = File.createTempFile("cfg", "").apply { delete(); mkdirs(); File(this, "plugin").mkdirs(); File(this, "plugin/cl0udly-brain.js").writeText("export {}") }
+    private fun dir() = File.createTempFile("cfg", "").apply { delete(); mkdirs(); File(this, "plugin").mkdirs(); File(this, "plugin/halis-brain.js").writeText("export {}") }
     private fun lock(d: File) = File(d, "package-lock.json")
 
     @Test fun sameSettingsAreNotWrittenAgain() {
@@ -47,7 +47,7 @@ class ServerStartTest {
     @Test fun aRealInstallNobodyUsesGoes() {
         val d = dir(); real(d); Brain.skipNpm(d)
         assertFalse(File(d, "node_modules/@opencode-ai/plugin/package.json").exists())
-        assertTrue(lock(d).readText().contains("cl0udly-no-npm"))
+        assertTrue(lock(d).readText().contains("halis-no-npm"))
     }
 
     @Test fun aRealInstallInUseStays() {

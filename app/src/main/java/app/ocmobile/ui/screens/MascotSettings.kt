@@ -40,7 +40,7 @@ import app.ocmobile.ui.theme.Oc
 import app.ocmobile.ui.theme.screenBackdrop
 
 /**
- * The "cl0udly" tab in settings (only in the cl0udly look): a live preview of the mascot, what it
+ * The "halis" tab in settings (only in the halis look): a live preview of the mascot, what it
  * can do and reacts to, its outfit (by date, none, or any by hand), stats and the room.
  */
 @Composable
@@ -53,7 +53,7 @@ fun MascotSettings(nav: Nav) {
     fun toggle(set: (Boolean) -> Unit): (Boolean) -> Unit = { set(it); rev++ }
 
     Column(Modifier.fillMaxSize().screenBackdrop("MascotSettings")) {
-        TopBar("cl0udly", left = { IconBtn(Ic.Back, { nav.pop() }) })
+        TopBar("Halis", left = { IconBtn(Ic.Back, { nav.pop() }) })
         // the scroll lives outside the redraw, or every switch threw the screen back to the top
         val scroll = rememberScrollState()
         key(rev) {
@@ -69,7 +69,7 @@ fun MascotSettings(nav: Nav) {
 
                 SectionLabel("In chats")
                 SettingsGroup {
-                    SettingsRow("The assistant is cl0udly", subtitle = "Knows its name, that it's a cloud living in this app, and names its real model when asked", icon = Ic.Chat,
+                    SettingsRow("The assistant is Halis", subtitle = "Knows its name, that it's a cloud living in this app, and names its real model when asked", icon = Ic.Chat,
                         trailing = { OcSwitch(p.mascotPersona, toggle { p.mascotPersona = it }) })
                 }
 

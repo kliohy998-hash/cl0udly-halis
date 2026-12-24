@@ -123,7 +123,7 @@ private const val DRAWER_WIDTH = 0.94f
 /** The permanent chat list on a tablet or a phone on its side. */
 private val SIDE_WIDTH = 320.dp
 private const val DRAWER_SHRINK = 0.08f
-/** A screen sliding over another in cl0udly. */
+/** A screen sliding over another in halis. */
 private const val PUSH_MS = 170
 private const val DRAWER_CORNER = 28f
 
@@ -150,7 +150,7 @@ fun OcRoot() {
         }
     }
     val rt by Graph.runtime.state.collectAsState()
-    // where the finger last went down: cl0udly's windows open right there
+    // where the finger last went down: halis's windows open right there
     // before the first Mega search the whole app shakes once, then the risk notice opens
     val shakeX = remember { androidx.compose.animation.core.Animatable(0f) }
     LaunchedEffect(app.ocmobile.data.MegaSearch.shake) {
@@ -262,10 +262,10 @@ private fun Shell(rt: RuntimeState) {
 
     // How far the drawer is out, 0..1: the screen behind follows it to the right and shrinks a little.
     var screenW by remember { androidx.compose.runtime.mutableFloatStateOf(0f) }
-    // cl0udly: the menu takes the whole screen and pushes the chat out, as in ChatGPT
+    // halis: the menu takes the whole screen and pushes the chat out, as in ChatGPT
     val drawerWidth = if (Oc.almost) 1f else DRAWER_WIDTH
     val sheetW = screenW * drawerWidth
-    // cl0udly: the menu follows a sideways swipe from anywhere on the screen, as in ChatGPT. Material's own drag
+    // halis: the menu follows a sideways swipe from anywhere on the screen, as in ChatGPT. Material's own drag
     // wanted half the screen before it would open the full-width menu; this one opens it after a short pull or a flick
     val pull = remember { androidx.compose.animation.core.Animatable(0f) }
     fun drawerProgress(): Float = drawerUiProgress(wide, drawer.isOpen, drawer.currentOffset, sheetW, pull.value)
@@ -356,7 +356,7 @@ private fun Shell(rt: RuntimeState) {
             if (!wide) ModalDrawerSheet(drawerContainerColor = c.bg, drawerShape = RectangleShape, windowInsets = WindowInsets(0), modifier = Modifier.fillMaxWidth(drawerWidth).then(
                 if (!Oc.almost) Modifier.graphicsLayer { translationX = -menuBack.value }
                 else Modifier.graphicsLayer {
-                    // cl0udly, measured from ChatGPT's recording: the menu doesn't slide over, it comes up in place,
+                    // halis, measured from ChatGPT's recording: the menu doesn't slide over, it comes up in place,
                     // from 24 dp to the left, out of a blur into focus; the back gesture takes it the same way out
                     // closed, it stays where Material put it, off the screen: shifted back in, the invisible menu
                     // lay over the screen and took its taps (the menu button opened a chat from it)
@@ -412,7 +412,7 @@ private fun Shell(rt: RuntimeState) {
             ).graphicsLayer {
                 val p = drawerProgress()
                 if (p > 0f && !shrink) {
-                    // cl0udly, as ChatGPT: the screen stays where it is and goes out of focus and dark under the menu
+                    // halis, as ChatGPT: the screen stays where it is and goes out of focus and dark under the menu
                     val q = p * (1f - menuBack.value / sheetW.coerceAtLeast(1f))
                     alpha = 1f - q
                     if (android.os.Build.VERSION.SDK_INT >= 31) {
@@ -464,7 +464,7 @@ private fun Shell(rt: RuntimeState) {
                           nav.direction == 2 -> fadeIn(tween(Mo.SMALL, easing = Mo.Out)) togetherWith fadeOut(tween(Mo.SMALL, easing = Mo.Out))
                           // fast: the screen slides in within ~200 ms with a sharp start and a soft stop;
                           // the one underneath moves a quarter of the way (parallax) and dims
-                          // cl0udly: the whole new screen slides over from the right edge and goes back the same way, so a
+                          // halis: the whole new screen slides over from the right edge and goes back the same way, so a
                           // tap and the back gesture (which drags the screen by the finger) look like one motion
                           // 170 ms, as measured in ChatGPT (its pushes take 130 to 170)
                           almost && nav.direction > 0 -> slideInHorizontally(tween(PUSH_MS, easing = Mo.Out)) { it } togetherWith
@@ -475,7 +475,7 @@ private fun Shell(rt: RuntimeState) {
                               (slideOutHorizontally(tween(Mo.MEDIUM, easing = Mo.Out)) { -it / 4 } + fadeOut(tween(Mo.SMALL, 50, Mo.Out)))
                           nav.direction < 0 -> (slideInHorizontally(tween(Mo.MEDIUM, easing = Mo.Out)) { -it / 4 } + fadeIn(tween(Mo.SMALL, easing = Mo.Out))) togetherWith
                               (slideOutHorizontally(tween(Mo.MEDIUM, easing = Mo.Out)) { it / 5 } + fadeOut(tween(Mo.TAP, easing = Mo.Out)))
-                          // the new cl0udly design: from the side menu the screen just rises 12dp as it shows, nothing scales
+                          // the new halis design: from the side menu the screen just rises 12dp as it shows, nothing scales
                           almost -> (fadeIn(tween(Mo.SMALL, easing = Mo.Out)) + androidx.compose.animation.slideInVertically(tween(Mo.SMALL, easing = Mo.Out)) { rise }) togetherWith
                               fadeOut(tween(Mo.TAP, easing = Mo.Out))
                           // from the side menu (chat → settings and back): the new screen rises a little out of
@@ -621,7 +621,7 @@ private fun RouteContent(r: Route, nav: Nav, open: () -> Unit) {
         is Route.Preview -> app.ocmobile.ui.screens.PreviewScreen(r.url, r.sessionId, nav)
     }}
 
-/** A QR code or a cl0udly://connect link: ask whether to connect, then connect. */
+/** A QR code or a halis://connect link: ask whether to connect, then connect. */
 @Composable
 private fun ConnectPrompt(nav: Nav) {
     val c = Oc.c
@@ -741,12 +741,12 @@ private fun CrashOfferHost() {
     // a newer version may already have the fix: that helps now, a report about the old one doesn't
     val upd by app.ocmobile.data.Updater.state.collectAsState()
     if (upd is app.ocmobile.data.Updater.State.Available) {
-        app.ocmobile.ui.components.OcDialog("cl0udly closed unexpectedly", { close() }, "Update", { app.ocmobile.ui.components.UpdateUi.open.value = true; close() }, dismissText = "Not now") {
+        app.ocmobile.ui.components.OcDialog("Halis closed unexpectedly", { close() }, "Update", { app.ocmobile.ui.components.UpdateUi.open.value = true; close() }, dismissText = "Not now") {
             Txt("There is a newer version, and it may already have the fix.", size = 15.sp, color = Oc.c.textDim, lineHeight = 21.sp)
         }
         return
     }
-    app.ocmobile.ui.components.OcDialog("cl0udly closed unexpectedly", { close() }, "Send report", {
+    app.ocmobile.ui.components.OcDialog("Halis closed unexpectedly", { close() }, "Send report", {
         // "java.lang.IllegalStateException: text" → "Crash: IllegalStateException: text"
         val title = (e.substringBefore(':').substringAfterLast('.') + e.substringAfter(':', "").let { if (it.isBlank()) "" else ":$it" }).take(90)
         app.ocmobile.data.BugReport.open(ctx, "Crash: $title", "", true) // i18n-ignore

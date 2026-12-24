@@ -47,7 +47,7 @@ object Storage {
     /** Writes [APT_SLIM] when it is missing or older; cheap, so it runs on every server start. */
     fun slimApt(paths: RuntimePaths) {
         runCatching {
-            val f = paths.host("/etc/apt/apt.conf.d/99cl0udly-slim")
+            val f = paths.host("/etc/apt/apt.conf.d/99halis-slim")
             if (f.isFile && f.readText() == APT_SLIM) return
             f.parentFile?.mkdirs(); f.writeText(APT_SLIM)
         }

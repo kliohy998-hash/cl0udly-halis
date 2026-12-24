@@ -78,7 +78,7 @@ import app.ocmobile.ui.theme.lookBackdrop
  */
 
 @Composable
-/** [bare]: inside a shared pill (the chat's top right in cl0udly), so no circle of its own. */
+/** [bare]: inside a shared pill (the chat's top right in halis), so no circle of its own. */
 fun UsageRing(chat: Chat?, nav: Nav, bare: Boolean = false) {
     val c = Oc.c
     val look = Oc.look.id
@@ -122,7 +122,7 @@ private fun levelColor(f: Float, normal: Color) = when {
 private fun Ring(target: Float, color: Color, modifier: Modifier, stroke: Dp, square: Boolean = false) {
     val track = Oc.c.text.copy(alpha = 0.12f)
     val fa = androidx.compose.animation.core.animateFloatAsState(target, androidx.compose.animation.core.tween(400), label = "ring")
-    // cl0udly: a dot where the ring starts, so an empty ring still reads as a meter and not a blank circle
+    // halis: a dot where the ring starts, so an empty ring still reads as a meter and not a blank circle
     val startDot = Oc.look.id == "cloud"
     Canvas(modifier) {
         val f = fa.value
@@ -163,7 +163,7 @@ private fun resets(w: UsageWindow): String {
 @Composable
 private fun partColor(key: String): Color {
     val c = Oc.c
-    // cl0udly: every slice its own hue and brightness, so neighbors differ even without color vision
+    // halis: every slice its own hue and brightness, so neighbors differ even without color vision
     if (Oc.look.id == "cloud") return when (key) {
         "prompt" -> c.textDim
         "tools" -> if (c.isDark) Color(0xFF4F7CC2) else Color(0xFF5B8BD6)
@@ -239,7 +239,7 @@ private fun UsagePanel(chat: Chat?, nav: Nav, onDismiss: () -> Unit) {
         "kimi", "cloud" -> RoundedCornerShape(if (Oc.almost) 20.dp else 32.dp)
         else -> RoundedCornerShape(20.dp)
     }
-    // new cl0udly design: a paper sheet with a 1px line, like the settings groups
+    // new halis design: a paper sheet with a 1px line, like the settings groups
     val bg = when { Oc.almost -> c.surface; look == "terminal" -> c.bg; look == "chatgpt" || look == "kimi" || look == "cloud" -> c.surfaceHigh; else -> c.surface }
     val border = look !in setOf("chatgpt", "messenger", "cards")
 

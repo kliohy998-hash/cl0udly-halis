@@ -465,7 +465,7 @@ fun ChatScreen(id: String, nav: Nav, onMenu: () -> Unit) {
                             )
                             // while the agent works you can go play with the mascot
                             if (busy && Oc.look.id == "cloud") Txt(
-                                "Play with cl0udly while you wait ›", size = 13.sp, color = c.textDim,
+                                "Play with Halis while you wait ›", size = 13.sp, color = c.textDim,
                                 modifier = Modifier.clip(Oc.round(8.dp)).clickable { nav.push(app.ocmobile.ui.Route.Mascot) }.padding(vertical = 4.dp),
                             )
                             retries[id]?.let { RetryCard(it, nav, onStop = { Graph.scope.launch { runCatching { Graph.chats.stop(id) } } }) }
@@ -526,7 +526,7 @@ fun ChatScreen(id: String, nav: Nav, onMenu: () -> Unit) {
                 title = null,
                 left = { Row(verticalAlignment = Alignment.CenterVertically) { if (incognito) IconBtn(Ic.Close, { nav.pop() }) else app.ocmobile.ui.components.MenuBtn(onMenu); app.ocmobile.ui.components.TopModelPill(state, title = if (Oc.almost) hub.session(id)?.displayTitle?.takeIf { it.isNotBlank() } else null) } },
                 right = {
-                    // cl0udly: the ring and ⋯ share one pill, as ChatGPT groups its top right buttons
+                    // halis: the ring and ⋯ share one pill, as ChatGPT groups its top right buttons
                     val joined = Oc.almost && !megaLive && !incognito
                     Row(
                         if (joined) Modifier.clip(CircleShape).background(c.surfaceHigh.copy(alpha = 0.7f)).border(1.dp, c.border, CircleShape) else Modifier,
@@ -711,7 +711,7 @@ fun ChatScreen(id: String, nav: Nav, onMenu: () -> Unit) {
                             sendingNow = false
                         }
                     },
-                    placeholder = if (sendingNow) "Sending…" else if (editing != null) "Edit your message" else if (megaLive) "Add a hint while it searches" else if (busy) "Change something on the way" else if (Oc.look.id == "claude") "Reply or hold to talk" else "Reply to ${if (app.ocmobile.data.Persona.on) "cl0udly" else "OpenCode"}…",
+                    placeholder = if (sendingNow) "Sending…" else if (editing != null) "Edit your message" else if (megaLive) "Add a hint while it searches" else if (busy) "Change something on the way" else if (Oc.look.id == "claude") "Reply or hold to talk" else "Reply to ${if (app.ocmobile.data.Persona.on) "halis" else "OpenCode"}…",
                     dashed = incognito, floating = true,
                     onSend = {
                         val text = state.text.trim()
@@ -896,7 +896,7 @@ private fun RetryCard(r: app.ocmobile.data.RetryInfo, nav: Nav, onStop: () -> Un
         if (free) Ic.Clock else Ic.Warning,
         if (free) "The free limit is used up" else if (dns) "No connection to the provider" else r.title ?: "The provider is not answering",
         if (free) app.ocmobile.data.I18n.t("OpenCode's server caps the built-in free models, and waiting doesn't always help. Another free model or your own provider goes on right away.") +
-            (if (vpn) " " + app.ocmobile.data.I18n.t("A VPN shares its address with other people, and the cap counts all of them. Add cl0udly to your VPN's exceptions (split tunneling) and the free models go out from your own address while the VPN stays on.") else "")
+            (if (vpn) " " + app.ocmobile.data.I18n.t("A VPN shares its address with other people, and the cap counts all of them. Add Halis to your VPN's exceptions (split tunneling) and the free models go out from your own address while the VPN stays on.") else "")
         else if (dns) "The phone couldn't look up the provider's address. Check the internet, or turn off the VPN or Private DNS for a moment."
         else "OpenCode keeps trying by itself. Stop it to send your next message with another model.",
         app.ocmobile.ui.components.Tone.Wait, Modifier.padding(top = 12.dp),

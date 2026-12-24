@@ -13,7 +13,7 @@ import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.buildJsonObject
 
 /**
- * The app's own settings as the agent sees them: it knows it lives in cl0udly, where each setting is, what it is set
+ * The app's own settings as the agent sees them: it knows it lives in halis, where each setting is, what it is set
  * to now, and changes one when the user asks. In the chat a change is a row of the real settings with a live switch
  * (AppSettingsCard), so it is seen at once and undone with a tap. The computer has the same (AppControl there).
  *
@@ -73,7 +73,7 @@ object AppControl {
             switch("frost", "Frost while it works", "Winter", { p.winterFrost }) { p.winterFrost = it },
             switch("new_year_countdown", "New Year countdown", "Winter", { p.winterCountdown }) { p.winterCountdown = it },
             switch("cloud_on_home", "Show on the home screen", "The cloud", { p.mascotOn }) { p.mascotOn = it },
-            switch("cloud_character", "The assistant is cl0udly", "The cloud", { p.mascotPersona }) { p.mascotPersona = it },
+            switch("cloud_character", "The assistant is Halis", "The cloud", { p.mascotPersona }) { p.mascotPersona = it },
             choice("group_chats", "Group chats", "Layout", GROUPS, { p.group() }) { p.listGroup = it },
             switch("bottom_tabs", "Show tabs", "Layout", { p.tabBar }) { p.tabBar = it },
             switch("hold_mic", "Hold the mic to dictate", "Layout", { p.micHold }) { p.micHold = it },
@@ -141,7 +141,7 @@ object AppControl {
         fun fits(vararg s: String) = words.isEmpty() || words.any { w -> s.any { norm(it).contains(w) } }
         val some = settings.filter { fits(it.id, it.title, I18n.t(it.title), it.place, I18n.t(it.place), spots.firstOrNull { s -> s.title == it.place }?.words.orEmpty()) }.ifEmpty { settings }
         return buildString {
-            append("You are in a chat of cl0udly ${app.ocmobile.BuildConfig.VERSION_NAME} on this phone. The app's language: ${I18n.code}. Model: ${p.providerId}/${p.modelId}.\n\n") // i18n-ignore
+            append("You are in a chat of Halis ${app.ocmobile.BuildConfig.VERSION_NAME} on this phone. The app's language: ${I18n.code}. Model: ${p.providerId}/${p.modelId}.\n\n") // i18n-ignore
             append("Settings you can change with $CHANGE (id | name on the screen | where | now | values):\n") // i18n-ignore
             some.forEach { s -> append("${s.id} | ${I18n.t(s.title)} | ${path(s.place)} | ${s.get()} | ${s.values.joinToString(", ") { it.first }}\n") }
             append("\nScreens you can show with $SHOW, for all the rest: ") // i18n-ignore

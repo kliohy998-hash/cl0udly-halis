@@ -126,12 +126,12 @@ class Prefs(ctx: Context) {
         pinnedModels = (if (pin) l + "$provider/$model" else l).joinToString(",")
     }
     var recentModels by str("recent_models", "")      // provider/model, comma-separated, most recent first
-    /** The interface: only cl0udly's own looks stay; one borrowed from another app reads as cl0udly. */
+    /** The interface: only halis's own looks stay; one borrowed from another app reads as halis. */
     var edition: String
         get() = editionStored.takeIf { it == "cloud" } ?: "cloud"
         set(v) { editionStored = v }
     private var editionStored by str("edition", "cloud")
-    /** cl0udly's design: "new" (paper and ink, flat) or "classic" (night sky and pixel clouds). */
+    /** halis's design: "new" (paper and ink, flat) or "classic" (night sky and pixel clouds). */
     var cloudStyle by str("cloud_style", "new")
     var colorMode by str("color_mode", "system")      // system | light | dark
     /** Dark theme on pure black, for OLED screens. */
@@ -173,7 +173,7 @@ class Prefs(ctx: Context) {
     var language by str("language", "system")         // system | en | ru: the app's own words
     var enterKeyModeValue by str("enter_key_mode", "physical")  // physical | always | never: what Enter does in the chat input
     var accessBannerHidden by bool("access_banner_hidden", false)  // dismissed the hint about background work and notifications
-    // the cl0udly mascot: the "cl0udly" tab in settings
+    // the halis mascot: the "halis" tab in settings
     var mascotOn by bool("mascot_on", true)
     /** The mascot follows the app's own vibration switch. */
     val mascotHaptics: Boolean get() = haptics
@@ -183,7 +183,7 @@ class Prefs(ctx: Context) {
     var mascotMorning by bool("mascot_morning", true)
     var mascotSeasonal by bool("mascot_seasonal", true)      // snow, leaves, confetti, sneezes
     var mascotOutfit by str("mascot_outfit", "auto")        // auto, off or a holiday name
-    var mascotPersona by bool("mascot_persona", true)       // the agent introduces itself as the cl0udly cloud
+    var mascotPersona by bool("mascot_persona", true)       // the agent introduces itself as the halis cloud
     var petCount by str("pet_count", "0")             // how many times the mascot was petted
     var lastMorning by str("last_morning", "")         // the day the mascot already did its morning stretch
     var pongLevel by str("pong_level", "normal")       // easy, normal, hard: how quick the mascot is at ping-pong
@@ -196,7 +196,7 @@ class Prefs(ctx: Context) {
     var teamFileLast by str("team_file_last", "")      // the team file as the app last wrote it
     var teamMax by str("team_max", "3")                 // auto: the most helpers allowed
     var teamAlways by str("team_always", "")            // provider/model per line: helpers that never ask first
-    var brainStyle by bool("brain_style", true)         // brief replies, every step checked (cl0udly-brain plugin)
+    var brainStyle by bool("brain_style", true)         // brief replies, every step checked (halis-brain plugin)
     var brainPrune by str("brain_prune", "8000")       // tool output cut to head and tail above this many characters; 0 keeps it
     var updateAuto by bool("update_auto", true)          // check GitHub releases on launch
     var autoResume by bool("auto_resume", true)           // a task cut off by a stopped server continues by itself

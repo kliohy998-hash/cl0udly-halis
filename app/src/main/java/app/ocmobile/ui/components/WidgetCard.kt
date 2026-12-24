@@ -164,7 +164,7 @@ fun WidgetPack(name: String, all: List<HomeWidget>, busy: Boolean, fresh: Boolea
 internal fun rows(all: List<Pair<HomeWidget?, String>>): List<List<Pair<HomeWidget?, String>>> =
     all.filter { it.second == "small" }.chunked(2) + all.filter { it.second != "small" }.map { listOf(it) }
 
-private const val BY_HAND = "Hold an empty spot on your home screen, tap Widgets and pick cl0udly there"
+private const val BY_HAND = "Hold an empty spot on your home screen, tap Widgets and pick halis there"
 
 @Composable
 private fun Placed() {

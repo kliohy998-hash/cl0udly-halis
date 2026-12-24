@@ -70,10 +70,10 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
 object Links {
-    const val ALMOST = "https://almost-apps.vercel.app/en"
-    const val SITE = "$ALMOST/download/cl0udly"
+    const val ALMOST = "https://github.com/kliohy998-hash/cl0udly-halis"
+    const val SITE = "$ALMOST/releases"
     const val TELEGRAM = "https://t.me/almost_offi"
-    const val GITHUB = "https://github.com/mistqkw/cl0udly-mobile"
+    const val GITHUB = "https://github.com/kliohy998-hash/cl0udly-halis"
 }
 
 /**
@@ -136,19 +136,18 @@ fun AboutScreen(nav: Nav) {
             SectionLabel("Where to find us")
             SettingsGroup(Modifier.riseIn(4)) {
                 SettingsRow("Website", icon = Ic.Globe, onClick = { ctx.openLink(Links.SITE) })
-                SettingsRow("Telegram channel", icon = Ic.Chat, onClick = { ctx.openLink(Links.TELEGRAM) })
                 SettingsRow("Source on GitHub", icon = Ic.GitHub, onClick = { ctx.openLink(Links.GITHUB) })
                 SettingsRow("OpenCode documentation", icon = Ic.External, onClick = { ctx.openLink("https://opencode.ai/docs") })
                 SettingsRow("OpenCode Go console", icon = Ic.External, onClick = { ctx.openLink("https://opencode.ai/console") })
             }
             SectionLabel("Licences")
             Txt(
-                "cl0udly is free software under the GNU GPL, version 3 or later. It comes with no warranty. An unofficial client for OpenCode (MIT). It carries proot and libtalloc from the Termux packages (GPL-2.0, LGPL-3.0) and downloads Ubuntu Base 24.04 on the first run. The fonts Inter, Red Hat Display and JetBrains Mono are under the SIL Open Font License.",
+                "Halis is free software under the GNU GPL, version 3 or later. It comes with no warranty. An unofficial client for OpenCode (MIT). It carries proot and libtalloc from the Termux packages (GPL-2.0, LGPL-3.0) and downloads Ubuntu Base 24.04 on the first run. The fonts Inter, Red Hat Display and JetBrains Mono are under the SIL Open Font License.",
                 Modifier.padding(horizontal = 24.dp), size = 14.sp, color = c.textDim, lineHeight = 20.sp,
             )
             Pill("Copy details for a bug report", {
                 (ctx.getSystemService(android.content.Context.CLIPBOARD_SERVICE) as android.content.ClipboardManager)
-                    .setPrimaryClip(android.content.ClipData.newPlainText("cl0udly", bugDetails()))
+                    .setPrimaryClip(android.content.ClipData.newPlainText("Halis", bugDetails()))
                 app.ocmobile.ui.components.copiedNote()
             }, Modifier.padding(start = 16.dp, end = 16.dp, top = 24.dp).fillMaxWidth(), filled = false)
             MadeByAlmost(Modifier.padding(top = 20.dp).align(Alignment.CenterHorizontally)) { ctx.openLink(Links.ALMOST) }
@@ -156,13 +155,13 @@ fun AboutScreen(nav: Nav) {
     }
 }
 
-/** "cl0udly", its letters rising one after another as the page opens; a tap turns the zero over like a coin. */
+/** "halis", its letters rising one after another as the page opens; a tap turns the zero over like a coin. */
 @Composable
 private fun BigName(modifier: Modifier = Modifier) {
     val c = Oc.c
     val motion = rememberMotionEnabled()
     val scope = rememberCoroutineScope()
-    val word = "cl0udly"
+    val word = "halis"
     val rise = remember { List(word.length) { Animatable(if (motion) 0f else 1f) } }
     val coin = remember { Animatable(0f) }
     LaunchedEffect(Unit) { rise.forEachIndexed { i, a -> launch { a.animateTo(1f, tween(Mo.SCREEN, delayMillis = 28 * i, easing = Mo.Out)) } } }
@@ -197,12 +196,12 @@ fun MadeByAlmost(modifier: Modifier = Modifier, onClick: () -> Unit) {
     LaunchedEffect(seen) { if (seen && t.value < 1f) { delay(260); Haptics.tick(); t.animateTo(1f, spring(0.55f, 700f)) } }
     Row(
         modifier.onGloballyPositioned { if (!seen && it.boundsInWindow().let { b -> b.height > 0 && b.bottom < screen }) seen = true }
-            .clip(Oc.pill).tap(onClick = onClick).padding(horizontal = 16.dp, vertical = 12.dp).clearAndSetSemantics { contentDescription = "made by almost" }, // i18n-ignore
+            .clip(Oc.pill).tap(onClick = onClick).padding(horizontal = 16.dp, vertical = 12.dp).clearAndSetSemantics { contentDescription = "Halis" }, // i18n-ignore
         horizontalArrangement = Arrangement.Center,
     ) {
-        Text("made by almos", color = c.text, fontSize = 17.sp, fontFamily = MarkFamily, letterSpacing = (-0.02).em) // i18n-ignore
+        Text("Hali", color = c.text, fontSize = 17.sp, fontFamily = MarkFamily, letterSpacing = (-0.02).em) // i18n-ignore
         Text(
-            "t",
+            "s",
             Modifier.graphicsLayer { val k = t.value; alpha = (k * 1.4f).coerceIn(0f, 1f); translationY = -(1f - k) * 12.dp.toPx() },
             color = c.text.copy(alpha = if (c.isDark) 0.4f else 0.32f), fontSize = 17.sp, fontFamily = MarkFamily, letterSpacing = (-0.02).em,
         )
@@ -211,7 +210,7 @@ fun MadeByAlmost(modifier: Modifier = Modifier, onClick: () -> Unit) {
 
 /** What a report needs and nothing about you: versions, the phone, the server's state. Always in English. */
 private fun bugDetails(): String = buildString {
-    appendLine("cl0udly ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE})") // i18n-ignore
+    appendLine("Halis ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE})") // i18n-ignore
     appendLine("Android ${android.os.Build.VERSION.RELEASE} (API ${android.os.Build.VERSION.SDK_INT}), ${android.os.Build.MANUFACTURER} ${android.os.Build.MODEL}, ${android.os.Build.SUPPORTED_ABIS.firstOrNull()}") // i18n-ignore
     appendLine("OpenCode ${Graph.prefs.opencodeVersion.ifBlank { "not installed" }}, server ${Graph.runtime.state.value.javaClass.simpleName}, crashes lately ${Graph.runtime.recentCrashes}, compatibility mode ${Graph.prefs.noSeccomp}") // i18n-ignore
     appendLine("Free space ${Graph.paths.rootfs.parentFile?.usableSpace?.div(1_000_000) ?: "?"} MB, language ${I18n.code}") // i18n-ignore

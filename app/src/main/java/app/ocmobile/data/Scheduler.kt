@@ -98,7 +98,7 @@ object Scheduler {
             withTimeoutOrNull(10 * 60_000L) { delay(5_000); Graph.chats.statuses.first { it[s.id] == null } }
         } catch (e: Exception) {
             if (e is kotlinx.coroutines.CancellationException) throw e
-            PhoneBridge.notify(I18n.t("A scheduled task didn't run") + ": " + t.title, e.message ?: I18n.t("Open cl0udly and try again"), 0x7000 + (t.id.hashCode() and 0xfff))
+            PhoneBridge.notify(I18n.t("A scheduled task didn't run") + ": " + t.title, e.message ?: I18n.t("Open Halis and try again"), 0x7000 + (t.id.hashCode() and 0xfff))
         } finally { if (wake.isHeld) wake.release() }
     }
 

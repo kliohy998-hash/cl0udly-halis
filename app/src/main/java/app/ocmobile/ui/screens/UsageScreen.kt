@@ -218,7 +218,7 @@ fun UsageScreen(nav: Nav) {
             )
             Spacer(Modifier.height(16.dp))
             app.ocmobile.ui.components.SettingsGroup {
-                app.ocmobile.ui.components.SettingsRow("Your year with cl0udly", subtitle = "Days, hours and what you talked about", icon = Ic.Clock, chevron = true, onClick = { nav.push(app.ocmobile.ui.Route.Reflect) })
+                app.ocmobile.ui.components.SettingsRow("Your year with Halis", subtitle = "Days, hours and what you talked about", icon = Ic.Clock, chevron = true, onClick = { nav.push(app.ocmobile.ui.Route.Reflect) })
             }
         }
     }

@@ -100,7 +100,7 @@ fun SettingsScreen(nav: Nav, onMenu: () -> Unit) {
     }
 
     val almost = Oc.almost
-    // cl0udly: tiles filled like Claude's, no outline; other looks keep their outlined cards
+    // halis: tiles filled like Claude's, no outline; other looks keep their outlined cards
     val card = if (almost) Modifier.clip(Oc.round(22.dp)).background(c.surface) else Modifier.clip(Oc.round(22.dp)).border(1.dp, c.border, Oc.round(22.dp))
     Box(Modifier.fillMaxSize().screenBackdrop("SettingsScreen1")) {
     Column(Modifier.fillMaxSize()) {
@@ -289,7 +289,7 @@ fun CapabilitiesScreen(nav: Nav) {
                 SettingsRow("Skills", subtitle = "${app.ocmobile.data.Skills.local().size} skills, type / in a chat", icon = Ic.Scroll, onClick = { nav.push(Route.Skills) })
                 SettingsRow("Widgets", subtitle = "The agent makes them for your home screen", icon = Ic.Sections, onClick = { nav.push(Route.Widgets) })
             }
-            // cl0udly: the empty space under the list gets a small cloud with a hint
+            // halis: the empty space under the list gets a small cloud with a hint
             if (Oc.look.id == "cloud") Column(Modifier.fillMaxWidth().padding(top = 72.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                 app.ocmobile.ui.components.MiniCloudIcon(56.dp)
                 Spacer(Modifier.height(14.dp))
@@ -343,7 +343,7 @@ fun InstructionsScreen(nav: Nav) {
         Column(Modifier.weight(1f).verticalScroll(androidx.compose.foundation.rememberScrollState()).navigationBarsPadding().padding(bottom = 32.dp)) {
             SettingsGroup {
                 SettingsRow("Use custom instructions", subtitle = "Sent to the model with every message, in every chat", icon = Ic.Edit, trailing = { OcSwitch(on) { on = it; prefs.instructionsOn = it } })
-                SettingsRow("Instead of cl0udly's character", subtitle = "Only your set goes to the model, without the cloud's own personality", icon = Ic.Cloud, trailing = { OcSwitch(instead) { instead = it; prefs.instructionsReplacePersona = it } })
+                SettingsRow("Instead of Halis's character", subtitle = "Only your set goes to the model, without the cloud's own personality", icon = Ic.Cloud, trailing = { OcSwitch(instead) { instead = it; prefs.instructionsReplacePersona = it } })
             }
             Txt(
                 "You decide what goes here and you are responsible for it. The model and its provider still decide what they answer.",
@@ -512,7 +512,7 @@ fun AppearanceScreen(nav: Nav) {
             SettingsGroup {
                 SettingsRow("Side menu and layout", subtitle = "Sections, tabs, chat groups, the + menu", icon = Ic.Menu, chevron = true, onClick = { nav.push(Route.Layout) })
                 SettingsRow("Winter", subtitle = if (prefs.winter) "Snow, frost and the New Year, 1 December to 15 January" else "Off", icon = Ic.Sparkle, chevron = true, onClick = { nav.push(Route.Winter) })
-                SettingsRow("cl0udly", subtitle = "How the cloud reacts, outfits", icon = Ic.Cloud, chevron = true, onClick = { nav.push(Route.MascotSettings) })
+                SettingsRow("halis", subtitle = "How the cloud reacts, outfits", icon = Ic.Cloud, chevron = true, onClick = { nav.push(Route.MascotSettings) })
             }
         }
     }

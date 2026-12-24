@@ -52,7 +52,7 @@ object WhatsNewFeatures {
         mapOf(
             "0.0.4 beta-6" to listOf(
                 Feature(Ic.Sections, "Widgets for your home screen", "Say what you want to see there, and the agent makes it: a habit to tick off, the weather, days until something. One tap puts it on the home screen. They have settings, and come in packs"),
-                Feature(Ic.Wrench, "It fixes itself", "When a mistake in the settings, a broken file or a full phone stops the server, cl0udly finds the cause, repairs it and starts again. Your chats and files stay"),
+                Feature(Ic.Wrench, "It fixes itself", "When a mistake in the settings, a broken file or a full phone stops the server, Halis finds the cause, repairs it and starts again. Your chats and files stay"),
                 Feature(Ic.Zap, "Starts faster", "Your chats and models are there as soon as the app opens, and the server is ready sooner. A start that hangs is caught within a minute"),
                 Feature(Ic.Refresh, "Free models step in for each other", "When one runs out or doesn't answer, the next one goes on from the same place"),
                 Feature(Ic.Plus, "Ask it to add things", "\"Add this connector\", \"make me a command for this\", \"the model is missing\": the agent sets it up in the chat, and it works from the next message"),
@@ -69,7 +69,7 @@ object WhatsNewFeatures {
                 Feature(Ic.Wrench, "Fixed", "Replies that never started, a black screen instead of a game, a bar over selected text that covered half the screen, Reply and Read aloud wiping what you had copied, the first start waiting for a 30 MB download"),
             ),
             "0.0.4 beta-3" to listOf(
-                Feature(Ic.Sliders, "Ask for a setting", "\"Make the text bigger\", \"turn on the dark theme\": cl0udly changes its own settings, and the switch is right in the chat"),
+                Feature(Ic.Sliders, "Ask for a setting", "\"Make the text bigger\", \"turn on the dark theme\": Halis changes its own settings, and the switch is right in the chat"),
                 Feature(Ic.Code, "Watch it write", "A file appears line by line while the agent writes it. Code has clear colors, and tables fit the screen"),
                 Feature(Ic.Search, "Find in chat", "Search inside the open chat and step between the places. It's in ⋯"),
                 Feature(Ic.Share, "A chat as a file", "The whole chat in Markdown, to keep or to send"),
@@ -94,7 +94,7 @@ object WhatsNewFeatures {
                 Feature(Ic.Chart, "Your plan's limits", "ChatGPT, Claude, Copilot and Go show their own numbers for the model in use"),
                 Feature(Ic.Menu, "Quieter and simpler", "Fewer colors, cleaner menus, and everything in the language you chose"),
                 Feature(Ic.Back, "Back follows your finger", "Swipe back and the screen moves with you, the side menu too"),
-                Feature(Ic.Drive, "Storage", "See what takes space and clear it in one tap. cl0udly tells you when it grows past 3 GB"),
+                Feature(Ic.Drive, "Storage", "See what takes space and clear it in one tap. Halis tells you when it grows past 3 GB"),
                 Feature(Ic.Folder, "A folder for each chat", "What you send and what the agent makes stay with their chat and go with it"),
                 Feature(Ic.Waveform, "Voice mode", "One quiet shape that listens, thinks and talks"),
                 Feature(Ic.Terminal, "Files and Terminal", "Look through everything in Ubuntu and run commands yourself, in OpenCode settings"),

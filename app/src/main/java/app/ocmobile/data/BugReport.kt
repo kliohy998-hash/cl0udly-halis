@@ -15,7 +15,7 @@ import kotlinx.coroutines.launch
  * The server password and tokens are cut out of the log.
  */
 object BugReport {
-    private const val REPO = "mistqkw/cl0udly-mobile"
+    private const val REPO = "kliohy998-hash/cl0udly-halis"
     // GitHub cuts links that are too long; the log is shortened so everything fits
     private const val MAX_URL = 7000
 
@@ -116,7 +116,7 @@ object BugReport {
     // ---- telling the agent instead of filling a form ----
 
     /** The folder of the "report a bug" chat: the details for the agent, its rules, and the issue it writes. */
-    const val CHAT_DIR = "/root/.config/cl0udly/report"
+    const val CHAT_DIR = "/root/.config/halis/report"
 
     /** The agent writes things into the Ubuntu files on this phone; a computer has its own. */
     val chatAvailable get() = Graph.paths.localSupported && !Graph.devices.isRemote
@@ -157,9 +157,9 @@ object BugReport {
     }.getOrNull()
 
     private val RULES = """
-        # Problems and ideas for the cl0udly app
+        # Problems and ideas for the Halis app
 
-        The user tells you what went wrong in cl0udly (this Android app, a client for OpenCode) or what they'd like
+        The user tells you what went wrong in Halis (this Android app, a client for OpenCode) or what they'd like
         it to do. You run inside the same Ubuntu on the phone as the OpenCode server the app talks to. So:
 
         - a problem of the server or its setup you can often fix right here (below);
@@ -192,7 +192,7 @@ object BugReport {
 
         Never: change or show what is in `/root/.local/share/opencode/auth.json` (keys and logins), delete chats,
         projects or the user's files, stop or kill the `opencode` process (it is the one running you), change
-        entries named `phone` or starting with `team-`/`cl0udly` (the app manages them).
+        entries named `phone` or starting with `team-`/`halis` (the app manages them).
 
         Say in plain words what was wrong and what you changed. When the change needs the server to restart
         (most changes to opencode.jsonc do), create an empty file `restart-server` in this folder: a "Restart

@@ -50,7 +50,7 @@ class RuntimeController(
         const val OC_NPM_SUM = "sha512-bA/QpgwRgv20xVay0b4EGo3IjMQQl4GbODjhXWGUvovoJYYyFosueox2aLASxTbHK6oP1zpUxaZRFhgNrhhfgA=="
         fun ocNpm(v: String) = listOf("https://registry.npmjs.org", "https://registry.npmmirror.com").map { "$it/opencode-linux-arm64/-/opencode-linux-arm64-$v.tgz" }
         /** An empty file here asks the app to have the server reread its settings. */
-        const val RELOAD = "/root/.config/cl0udly/reload"
+        const val RELOAD = "/root/.config/halis/reload"
         const val OC_BIN = "/usr/local/bin/opencode"
         fun ocUrl(v: String) = "https://github.com/anomalyco/opencode/releases/download/v$v/opencode-linux-arm64.tar.gz"
     }
@@ -274,7 +274,7 @@ class RuntimeController(
                     "OPENCODE_SERVER_PASSWORD" to prefs.serverPassword,
                     // the past-chats skill reads old chats through the server's own API
                     "OPENCODE_URL" to "http://127.0.0.1:${prefs.serverPort}",
-                    "CL0UDLY_RELOAD" to RELOAD,
+                    "HALIS_RELOAD" to RELOAD,
                     "OPENCODE_DISABLE_AUTOUPDATE" to "true",
                     // no language servers fetched behind the user's back: hundreds of megabytes of storage and memory
                     "OPENCODE_DISABLE_LSP_DOWNLOAD" to "true",

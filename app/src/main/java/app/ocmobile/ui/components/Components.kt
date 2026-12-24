@@ -231,7 +231,7 @@ private fun ClaudeTopBar(title: String?, left: @Composable (() -> Unit)?, right:
 }
 
 /**
- * cl0udly, as in the Claude and ChatGPT apps: the round buttons in a row on top, the screen's name large on the
+ * halis, as in the Claude and ChatGPT apps: the round buttons in a row on top, the screen's name large on the
  * left under them. It rises 6 dp into place as the screen opens.
  */
 @Composable
@@ -366,7 +366,7 @@ fun OcSwitch(checked: Boolean, onChange: (Boolean) -> Unit) {
     // TalkBack reads it as a switch with its state
     val toggle = Modifier.toggleable(checked, role = androidx.compose.ui.semantics.Role.Switch, onValueChange = onChange)
     if (Oc.almost) {
-        // cl0udly: an ink track with a paper knob when on, an outlined empty track when off
+        // halis: an ink track with a paper knob when on, an outlined empty track when off
         val fill by animateColorAsState(if (checked) c.text else Color.Transparent, tween(Mo.SMALL, easing = Mo.Out), label = "fill")
         val knob by animateColorAsState(if (checked) c.bg else c.textDim, tween(Mo.SMALL, easing = Mo.Out), label = "knob")
         // under the finger the knob stretches toward the side it is about to go to, and runs there with a little give
@@ -402,8 +402,8 @@ fun SettingsGroup(modifier: Modifier = Modifier, content: @Composable ColumnScop
     val c = Oc.c
     // gaps between rows are painted with the group background: that gives 1px lines without separate dividers
     val m = when {
-        // cl0udly: a paper sheet with a 1px edge, rows split by 1px lines
-        // cl0udly: filled tiles split by thin gaps of the page colour, rounded only at the group's ends (Claude)
+        // halis: a paper sheet with a 1px edge, rows split by 1px lines
+        // halis: filled tiles split by thin gaps of the page colour, rounded only at the group's ends (Claude)
         Oc.almost -> modifier.padding(horizontal = 16.dp).fillMaxWidth().clip(RoundedCornerShape(22.dp)).background(c.bg)
         Oc.look.id == "chatgpt" -> modifier.padding(horizontal = 16.dp).fillMaxWidth().clip(Oc.round(18.dp)).background(c.border)
         // the gaps between rows show the page colour, not the pictures drawn behind the page
@@ -438,7 +438,7 @@ fun SettingsRow(
     ) {
         if (leading != null) { leading(); Spacer(Modifier.width(16.dp)) }
         else if (icon != null) when {
-            // cl0udly: a plain line icon, as in Claude and ChatGPT
+            // halis: a plain line icon, as in Claude and ChatGPT
             almost -> { Ico(icon, tint = titleColor, size = 22.dp); Spacer(Modifier.width(16.dp)) }
             circleIcon || look.kimiLike -> {
                 Box(Modifier.size(40.dp).clip(CircleShape).background(c.surfaceHigh), contentAlignment = Alignment.Center) { Ico(icon, tint = titleColor, size = 21.dp) }
@@ -446,7 +446,7 @@ fun SettingsRow(
             }
             else -> { Ico(icon, tint = titleColor, size = if (look == "chatgpt") 22.dp else 26.dp); Spacer(Modifier.width(18.dp)) }
         }
-        // cl0udly, as in Claude: a short value ("Off", "Build", "Pro") stands on the right of a one-line row;
+        // halis, as in Claude: a short value ("Off", "Build", "Pro") stands on the right of a one-line row;
         // a longer one goes under the title on a single line
         val shown = subtitle?.let { app.ocmobile.data.I18n.t(it) }
         val asValue = almost && trailing == null && shown != null && shown.length <= 16
@@ -456,7 +456,7 @@ fun SettingsRow(
         }
         if (asValue) { Spacer(Modifier.width(12.dp)); Txt(subtitle!!, size = 16.sp, color = c.textDim, maxLines = 1) }
         if (trailing != null) { Spacer(Modifier.width(12.dp)); trailing() }
-        // in cl0udly every row that opens something says so with a chevron
+        // in halis every row that opens something says so with a chevron
         if (chevron && !almost) Ico(Ic.ChevronRight, tint = c.textDim, size = 22.dp)
     }
 }
@@ -641,7 +641,7 @@ fun OcDialog(
 }
 
 /**
- * A dialog's answers in cl0udly: two pills of the same width, the action filled with ink (red when something is
+ * A dialog's answers in halis: two pills of the same width, the action filled with ink (red when something is
  * lost for good). Words too long to stand side by side go one under the other, the action first.
  */
 @Composable
@@ -667,7 +667,7 @@ private fun DialogButtons(no: String, onNo: () -> Unit, yes: String?, onYes: () 
 @Composable
 fun ChoiceRow(label: String, selected: Boolean, onClick: () -> Unit, icon: ImageVector? = null, subtitle: String? = null, badge: String? = null) {
     val c = Oc.c
-    // the picked one is the darkest ink, not a paler one: in cl0udly it read as switched off
+    // the picked one is the darkest ink, not a paler one: in halis it read as switched off
     val pick = if (Oc.almost) c.text else c.link
     val col by animateColorAsState(if (selected) pick else c.text, tween(Mo.SMALL, easing = Mo.Out), label = "choice")
     Row(
@@ -785,7 +785,7 @@ fun Monogram(id: String, name: String, size: Dp = 36.dp) {
 @Composable
 fun EmptyState(icon: ImageVector, title: String, text: String, modifier: Modifier = Modifier, mood: MiniMood = MiniMood.Idle) {
     Column(modifier.fillMaxWidth().padding(32.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-        // cl0udly: the little cloud instead of a big icon, glancing about, looking, or under its own rain
+        // halis: the little cloud instead of a big icon, glancing about, looking, or under its own rain
         if (Oc.look.id == "cloud" || Oc.almost) MiniCloudIcon(72.dp, mood) else Ico(icon, tint = Oc.c.textDim, size = 72.dp)
         Spacer(Modifier.height(24.dp))
         Txt(title, size = 22.sp, color = Oc.c.textDim, align = TextAlign.Center)

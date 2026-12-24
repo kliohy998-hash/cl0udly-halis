@@ -289,7 +289,7 @@ class ScreensShotsTest {
         OcDialog("Rename session", {}, "Save", {}) { OcTextField("Сайт для кофейни", {}) }
     }
     @Test fun dialogLong() = dialog("dialog-long", "light") {
-        OcDialog("cl0udly closed unexpectedly", {}, "Copy details for a bug report", {}) { Txt("Nothing after it is lost.") }
+        OcDialog("Halis closed unexpectedly", {}, "Copy details for a bug report", {}) { Txt("Nothing after it is lost.") }
     }
     @Test fun dialogInfo() = dialog("dialog-info", "dark") {
         OcDialog("How this is counted", {}) { Txt("Nothing after it is lost.") }

@@ -33,8 +33,8 @@ import app.ocmobile.ui.theme.Ic
 import app.ocmobile.ui.theme.Oc
 import app.ocmobile.ui.theme.rememberMotionEnabled
 
-/** Which of [AppControl]'s tools a call is, whoever's server ran it: this phone's ("phone_…") or a computer's ("cl0udly_…"). */
-fun appTool(name: String?): String? = name?.substringAfter('_', "")?.takeIf { it in AppControl.TOOLS && (name.startsWith("${PhoneBridge.NAME}_") || name.startsWith("cl0udly_")) }
+/** Which of [AppControl]'s tools a call is, whoever's server ran it: this phone's ("phone_…") or a computer's ("halis_…"). */
+fun appTool(name: String?): String? = name?.substringAfter('_', "")?.takeIf { it in AppControl.TOOLS && (name.startsWith("${PhoneBridge.NAME}_") || name.startsWith("halis_")) }
 
 /** A call that shows as a settings row in the chat (reading the list is an ordinary step). */
 fun isAppRow(p: Part) = p.type == "tool" && appTool(p.raw.str("tool")).let { it == AppControl.CHANGE || it == AppControl.SHOW }

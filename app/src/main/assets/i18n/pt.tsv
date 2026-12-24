@@ -2,7 +2,7 @@
 5 hours	5 horas
 7 days	7 dias
 About	Sobre
-About cl0udly	Sobre o cl0udly
+About halis	Sobre o halis
 Access	Acesso
 Account	Conta
 Achievement unlocked:	Conquista desbloqueada:
@@ -211,7 +211,7 @@ Interrupted	Interrompido
 Interrupted: 	Interrompido: 
 I promise I'm not a ghost.	Juro que não sou um fantasma.
 I see dead code.	Eu vejo código morto.
-It's a-me, cl0udly.	It's a-me, cl0udly!
+It's a-me, halis.	It's a-me, halis!
 It's dangerous to code alone.	É perigoso codar sozinho.
 It's just a refactor.	É só um refactor.
 It's not a bug, it's a weather event.	Não é bug, é fenômeno climático.
@@ -285,7 +285,7 @@ Narrow	Estreito
 Neutral grey, like the desktop app on this PC	Cinza neutro, como o app de desktop neste PC
 New	Novo
 New chat	Novo chat
-New games with the cloud in Settings → cl0udly	Novos jogos com a nuvem em Configurações → cl0udly
+New games with the cloud in Settings → halis	Novos jogos com a nuvem em Configurações → halis
 New line	Nova linha
 New task	Nova tarefa
 Next	Próximo
@@ -334,7 +334,7 @@ Open in default browser	Abrir no navegador padrão
 Open links in built-in browser	Abrir links no navegador interno
 Open links in the built-in browser	Abrir links no navegador interno
 Opens Changes when a session edits files.	Abre Alterações quando uma sessão edita arquivos.
-Opens cl0udly when you log in.	Abre o cl0udly quando você faz login.
+Opens halis when you log in.	Abre o halis quando você faz login.
 Open the folder	Abrir a pasta
 Outfit	Visual
 Outfits	Visuais
@@ -482,7 +482,7 @@ Text size	Tamanho do texto
 That's nice.	Que bom.
 That tickles!	Isso faz cócegas!
 The agent runs in a Linux container (Ubuntu via proot) right on your device, no computer needed. 	O agente roda em um contêiner Linux (Ubuntu via proot) direto no seu dispositivo: sem precisar de computador. 
-The assistant is cl0udly	O assistente é o cl0udly
+The assistant is Halis	O assistente é o halis
 The cloud is fine.	A nuvem tá de boa.
 The cloud is just someone else's phone.	A nuvem é só o celular de outra pessoa.
 The floor is lava.	O chão é lava.
@@ -544,8 +544,8 @@ What are we building today?	O que a gente constrói hoje?
 What are we making?	O que a gente vai criar?
 What it remembers	O que ele lembra
 What shall we write today?	O que vamos escrever hoje?
-What should cl0udly call you?	Como o cl0udly deve chamar você?
-What should cl0udly know about you?	O que o cl0udly deve saber sobre você?
+What should halis call you?	Como o halis deve chamar você?
+What should halis know about you?	O que o halis deve saber sobre você?
 What's new	Novidades
 What's the case?	Qual é o caso?
 What's the plan?	Qual é o plano?
@@ -571,7 +571,7 @@ Writing	Escrevendo
 Yes, delete all notes	Sim, excluir todas as notas
 You	Você
 You came to visit!	Você veio me visitar!
-Your cl0udly	Seu cl0udly
+Your halis	Seu halis
 your computer	seu computador
 You're up to date	Você está em dia
 Your name	Seu nome
@@ -603,7 +603,7 @@ Go back to the previous version	Voltar para a versão anterior
 Go back	Voltar
 No previous version yet	Ainda não há versão anterior
 the models did not load	os modelos não carregaram
-the cl0udly plugin did not load	o plugin cl0udly não carregou
+the halis plugin did not load	o plugin halis não carregou
 no opencode binary in the archive	nenhum binário do OpenCode no arquivo
 it did not start	ele não iniciou
 Remember this?	Lembrar disso?
@@ -743,15 +743,15 @@ Theme copied	Tema copiado
 Paste	Colar
 Reflect	Refletir
 No chats in this time yet. Come back after a few.	Ainda não há chats nesse período. Volte depois de alguns.
-Your time with cl0udly	Seu tempo com o cl0udly
+Your time with Halis	Seu tempo com o halis
 Most active day	Dia mais ativo
 Peak hour	Horário de pico
-Days with cl0udly	Dias com o cl0udly
+Days with Halis	Dias com o halis
 Longest streak	Maior sequência
 Chats per day	Chats por dia
 What about	Sobre o quê
 Folders	Pastas
-cl0udly can put this into words: it starts a chat with these numbers and your chat names.	O cl0udly pode colocar isso em palavras: ele inicia um chat com esses números e os nomes dos seus chats.
+Halis can put this into words: it starts a chat with these numbers and your chat names.	O halis pode colocar isso em palavras: ele inicia um chat com esses números e os nomes dos seus chats.
 Write my summary	Escrever meu resumo
 Starting…	Iniciando…
 Couldn't start the chat	Não foi possível iniciar o chat
@@ -849,15 +849,15 @@ Split replies into sections	Dividir respostas em seções
 Drawing a chart…	Desenhando um gráfico…
 Drawing a picture…	Desenhando uma imagem…
 Something else	Outra coisa
-cl0udly has a new look	O cl0udly tem um visual novo
-cl0udly is updated	O cl0udly foi atualizado
-Calm paper colors, bigger menus, smoother chat. Made in the almost style.	Cores de papel calmas, menus maiores, chat mais suave. No estilo almost.
+Halis has a new look	O halis tem um visual novo
+Halis is updated	O halis foi atualizado
+Calm paper colors, bigger menus, smoother chat. Made in the new style.	Cores de papel calmas, menus maiores, chat mais suave. No estilo almost.
 Here is what changed in this version.	Veja o que mudou nesta versão.
 Got it	Entendi
 Try the new design?	Experimentar o novo design?
 You can go back any time in Settings, Interface.	Você pode voltar quando quiser em Configurações, Interface.
 Keep the old one	Manter o antigo
-A new look in the almost style: paper colors, bigger menus and settings, calm animations	Um visual novo no estilo almost: cores de papel, menus e configurações maiores, animações calmas
+A new look in the new style: paper colors, bigger menus and settings, calm animations	Um visual novo no estilo almost: cores de papel, menus e configurações maiores, animações calmas
 Charts and pictures right in a reply: ask for a graph or a drawing	Gráficos e imagens direto na resposta: peça um gráfico ou um desenho
 Long replies split into cards at each heading, toggle it in the chat's menu	Respostas longas divididas em cartões por título, ative no menu do chat
 The agent's question pops up like in Claude, with a mic for your own answer	A pergunta do agente aparece como no Claude, com microfone para sua resposta
@@ -1018,7 +1018,7 @@ Files that OpenCode creates in your sessions will show up here.	Os arquivos que 
 Find and fix a bug in my project	Encontre e corrija um bug no meu projeto
 Find it in the OpenCode console under API Keys. It starts with “oc_sk_”.	Encontre-o no console do OpenCode em API Keys. Começa com “oc_sk_”.
 Finish in your browser	Conclua no seu navegador
-First rule of cl0udly:	Primeira regra do cl0udly:
+First rule of halis:	Primeira regra do halis:
 Fit more on the screen	Caiba mais na tela
 Fixed: the "OK" error and the used-up free limit with GitHub Copilot, broken replies from GPT-OSS	Corrigido: o erro “OK” e o limite gratuito esgotado com o GitHub Copilot, respostas quebradas do GPT-OSS
 Folder name	Nome da pasta
@@ -1212,7 +1212,7 @@ Pictures/OpenCode	Imagens/OpenCode
 Pinned on top	Fixado no topo
 Plan mode	Modo planejamento
 Plan my week from a messy list	Planeje minha semana a partir de uma lista bagunçada
-Play with cl0udly while you wait ›	Brinque com o cl0udly enquanto espera ›
+Play with Halis while you wait ›	Brinque com o halis enquanto espera ›
 Pollinations no longer works without a key. Pick another model.	Pollinations não funciona mais sem uma chave. Escolha outro modelo.
 Português (Brasil)	Português (Brasil)
 Progress on lock screen	Progresso na tela de bloqueio
@@ -1330,7 +1330,7 @@ Tell it something	Diga algo a ele
 Temperature 0–2 (empty: the model's default)	Temperatura 0–2 (vazio: padrão do modelo)
 That didn't work	Isso não funcionou
 That doesn't look like an OpenCode key.	Isso não parece uma chave do OpenCode.
-That's not a cl0udly connection code	Isso não é um código de conexão do cl0udly
+That's not a Halis connection code	Isso não é um código de conexão do halis
 The app can't show this kind of file.	O app não consegue mostrar esse tipo de arquivo.
 The app speaks Russian and English: pick it in Settings → Language	O app fala russo e inglês: escolha em Configurações → Idioma
 The archive is too big	O arquivo compactado é grande demais
@@ -1458,7 +1458,7 @@ browsing the web	navegando na web
 by almost	por quase
 can make mistakes. Check important changes.	pode cometer erros. Verifique alterações importantes.
 chat model	modelo de chat
-cl0udly classic	cl0udly classic
+halis classic	halis classic
 code omitted.	código omitido.
 d MMM	d MMM
 didn't accept the sign-in	não aceitou o login
@@ -1522,7 +1522,7 @@ with a pull request.	com um pull request.
 worries not found.	preocupações não encontradas.
 you always talk about your task.	sempre falar da sua tarefa.
 Only when you say "remember…"	Só quando você disser "lembre…"
-Bots and bridges: a Telegram or Discord bot that answers with your agent, a webhook, anything. Their chats show in the chat list with the history. Ask cl0udly to "make a Telegram bot integration" and it appears here.	Bots e pontes: um bot do Telegram ou Discord que responde com seu agente, um webhook, qualquer coisa. As conversas aparecem na lista com o histórico. Peça ao cl0udly para "criar uma integração de bot do Telegram" e ela aparece aqui.
+Bots and bridges: a Telegram or Discord bot that answers with your agent, a webhook, anything. Their chats show in the chat list with the history. Ask Halis to "make a Telegram bot integration" and it appears here.	Bots e pontes: um bot do Telegram ou Discord que responde com seu agente, um webhook, qualquer coisa. As conversas aparecem na lista com o histórico. Peça ao halis para "criar uma integração de bot do Telegram" e ela aparece aqui.
 friend	amigo
 Hi, {name}.	Oi, {name}.
 Hey, {name}.	E aí, {name}.
@@ -1670,13 +1670,13 @@ OpenCode keeps trying by itself. Stop it to send your next message with another 
 GitHub limits how often a network can check. Try again in an hour.	O GitHub limita com que frequência uma rede pode verificar. Tente de novo em uma hora.
 GitHub is having trouble right now. Try again later.	O GitHub está com problemas agora. Tente mais tarde.
 No connection to GitHub. Check the internet and try again.	Sem conexão com o GitHub. Verifique a internet e tente de novo.
-cl0udly on the web	cl0udly na web
+halis on the web	halis na web
 Made by almost	Feito por almost
 Other apps from the same hands	Outros apps das mesmas mãos
 Telegram channel	Canal no Telegram
 News, test builds and the chat	Novidades, builds de teste e o chat
 Support the project	Apoiar o projeto
-Help keep cl0udly going	Ajude o cl0udly a continuar
+Help keep halis going	Ajude o halis a continuar
 Sponsor	Patrocinador
 AIWorldXD on Telegram	AIWorldXD no Telegram
 almost_offi: news and test builds	almost_offi: novidades e builds de teste
@@ -1733,7 +1733,7 @@ Model per chat	Modelo por conversa
 Each chat keeps the model you picked in it	Cada conversa guarda o modelo escolhido nela
 The phone couldn't look up the provider's address. Check the internet, or turn off the VPN or Private DNS for a moment.	O telefone não conseguiu encontrar o endereço do provedor. Verifique a internet ou desligue a VPN ou o DNS privado por um momento.
 No connection to the provider	Sem conexão com o provedor
-OpenCode's server caps the built-in free models, and waiting doesn't always help. Another free model or your own provider goes on right away. A VPN shares its address with other people, and the cap counts all of them. Add cl0udly to your VPN's exceptions (split tunneling) and the free models go out from your own address while the VPN stays on.	O servidor do OpenCode limita os modelos grátis embutidos, e esperar nem sempre ajuda. Outro modelo grátis ou seu próprio provedor continua na hora. Uma VPN divide o endereço com outras pessoas, e o limite conta todas. Adicione o cl0udly às exceções da VPN (split tunneling) e os modelos grátis saem do seu próprio endereço com a VPN ligada.
+OpenCode's server caps the built-in free models, and waiting doesn't always help. Another free model or your own provider goes on right away. A VPN shares its address with other people, and the cap counts all of them. Add Halis to your VPN's exceptions (split tunneling) and the free models go out from your own address while the VPN stays on.	O servidor do OpenCode limita os modelos grátis embutidos, e esperar nem sempre ajuda. Outro modelo grátis ou seu próprio provedor continua na hora. Uma VPN divide o endereço com outras pessoas, e o limite conta todas. Adicione o halis às exceções da VPN (split tunneling) e os modelos grátis saem do seu próprio endereço com a VPN ligada.
 VPN settings	Configurações da VPN
 The provider cut the reply off midway	O provedor cortou a resposta no meio
 This is on the provider's side. It may have charged for the part it sent, so check your balance there before trying again, or pick another model.	Isso é do lado do provedor. Ele pode ter cobrado pela parte enviada, então confira o saldo lá antes de tentar de novo, ou escolha outro modelo.
@@ -1808,9 +1808,9 @@ Read:	Leu:
 1 hour	1 hora
 2 hours	2 horas
 "Mode" follows the chat's permission mode.	"Modo" segue o modo de permissão do chat.
-Reply to cl0udly…	Responder ao cl0udly…
+Reply to halis…	Responder ao halis…
 Reply to OpenCode…	Responder ao OpenCode…
-A VPN shares its address with other people, and the cap counts all of them. Add cl0udly to your VPN's exceptions (split tunneling) and the free models go out from your own address while the VPN stays on.	Uma VPN divide o endereço com outras pessoas, e o limite conta todo mundo junto. Coloque o cl0udly nas exceções da VPN (split tunneling) e os modelos gratuitos saem pelo seu próprio endereço, com a VPN ligada.
+A VPN shares its address with other people, and the cap counts all of them. Add Halis to your VPN's exceptions (split tunneling) and the free models go out from your own address while the VPN stays on.	Uma VPN divide o endereço com outras pessoas, e o limite conta todo mundo junto. Coloque o halis nas exceções da VPN (split tunneling) e os modelos gratuitos saem pelo seu próprio endereço, com a VPN ligada.
 Remote control	Controle remoto
 Address, e.g. 192.168.0.5:4096	Endereço, ex.: 192.168.0.5:4096
 Runs:	Executa:
@@ -1831,9 +1831,9 @@ Read	Leu
 Searched	Pesquisou
 Opened	Abriu
 Helper:	Auxiliar:
-cl0udly, winter	cl0udly, inverno
-cl0udly, winter light	cl0udly, inverno claro
-cl0udly, light	cl0udly, claro
+halis, winter	halis, inverno
+halis, winter light	halis, inverno claro
+halis, light	halis, claro
 Reminder	Lembrete
 Notification	Notificação
 Show a notification on the phone right now	Mostra uma notificação no celular agora mesmo
@@ -1856,7 +1856,7 @@ Battery, charging, network, local time and free storage of the phone	Bateria, ca
 404:	404:
 Houston,	Houston,
 You?	E você?
-cl0udly.	cl0udly.
+halis.	halis.
 like 127.0.0.1.	como o 127.0.0.1.
 {name}. Where to?	{name}. Pra onde vamos?
 The agent runs in a Linux container (Ubuntu via proot) right on your device, no computer needed. Setup downloads about 110 MB once.	O agente roda em um contêiner Linux (Ubuntu via proot) direto no seu dispositivo: sem precisar de computador. A configuração baixa cerca de 110 MB uma vez.
@@ -1934,8 +1934,8 @@ AI model	Modelo de IA
 Thinks longer, talks better	Pensa mais, conversa melhor
 Difficulty	Dificuldade
 Your color	Sua cor
-cl0udly comments on your moves. You can turn it off during the game too.	O cl0udly comenta seus lances. Dá para desligar durante a partida também.
-Play against cl0udly or an AI model	Contra o cl0udly ou um modelo de IA
+Halis comments on your moves. You can turn it off during the game too.	O halis comenta seus lances. Dá para desligar durante a partida também.
+Play against Halis or an AI model	Contra o halis ou um modelo de IA
 Rally the ball against the cloud	Rebata a bola contra a nuvem
 times petted	carinhos recebidos
 best ping-pong rally	recorde no pingue-pongue
@@ -1959,8 +1959,8 @@ Dictation needs the internet right now	O ditado precisa de internet agora
 Dictation in this language isn't available on this phone	O ditado neste idioma não está disponível neste celular
 Dictation stopped. Try again	O ditado parou. Tente de novo
 No integrations yet	Nenhuma integração ainda
-Ask cl0udly in a chat to make one. They live in ~/.config/opencode/integrations inside the environment.	Peça ao cl0udly em um chat para criar uma. Elas ficam em ~/.config/opencode/integrations dentro do ambiente.
-Ask cl0udly in a chat to make one.	Peça ao cl0udly em um chat para criar uma.
+Ask Halis in a chat to make one. They live in ~/.config/opencode/integrations inside the environment.	Peça ao halis em um chat para criar uma. Elas ficam em ~/.config/opencode/integrations dentro do ambiente.
+Ask Halis in a chat to make one.	Peça ao halis em um chat para criar uma.
 Where they live	Onde elas ficam
 Connectors give the agent extra tools: databases, browsers, docs.	Os conectores dão ao agente ferramentas extras: bancos de dados, navegadores, documentação.
 No chat, project or memory has these words.	Nenhum chat, projeto ou memória tem essas palavras.
@@ -1981,7 +1981,7 @@ Side menu and layout	Menu lateral e layout
 Sections, tabs, chat groups, the + menu	Seções, abas, grupos de chats, o menu +
 Snow, frost and the New Year, 1 December to 15 January	Neve, geada e Ano-Novo, de 1º de dezembro a 15 de janeiro
 How the cloud reacts, outfits	Como a nuvem reage, roupinhas
-Your year with cl0udly	Seu ano com o cl0udly
+Your year with Halis	Seu ano com o halis
 Days, hours and what you talked about	Dias, horários e sobre o que vocês conversaram
 Winter icons in the app	Ícones de inverno no app
 Snowflakes, fir trees and a jingle bell in place of the usual icons inside the app	Flocos de neve, pinheiros e um sininho no lugar dos ícones de sempre dentro do app
@@ -1992,7 +1992,7 @@ How the cloud reacts, outfits, the mini game	Como a nuvem reage, roupinhas, o mi
 Bots in messengers	Bots em mensageiros
 Hard	Difícil
 Get started	Começar
-Hi, I'm cl0udly	Oi, eu sou o cl0udly
+Hi, I'm Halis	Oi, eu sou o halis
 An agent that writes and runs code, right on this phone.	Um agente que escreve e roda código aqui mesmo, neste celular.
 An agent that writes and runs code, right on this computer.	Um agente que escreve e roda código aqui mesmo, neste computador.
 Code, files and a terminal	Código, arquivos e um terminal
@@ -2081,7 +2081,7 @@ Add models by their ID, as the provider names them. Separate several with commas
 e.g. gpt-4.1-mini	ex.: gpt-4.1-mini
 Use custom instructions	Usar instruções personalizadas
 Sent to the model with every message, in every chat	Enviadas ao modelo com cada mensagem, em todos os chats
-Instead of cl0udly's character	No lugar do jeito do cl0udly
+Instead of Halis's character	No lugar do jeito do halis
 Only your set goes to the model, without the cloud's own personality	Só o seu conjunto vai para o modelo, sem a personalidade da nuvem
 You decide what goes here and you are responsible for it. The model and its provider still decide what they answer.	Você decide o que vai aqui e é responsável por isso. O modelo e o provedor ainda decidem o que respondem.
 Sets	Conjuntos
@@ -2092,7 +2092,7 @@ Use no set	Nenhum conjunto
 Delete this set?	Excluir este conjunto?
 Its text is gone for good.	O texto dele some para sempre.
 Added to the model menu	Adicionado ao menu de modelos
-cl0udly takes	O cl0udly ocupa
+halis takes	O halis ocupa
 Freed	Liberado
 Not now	Agora não
 Most of it can go without touching your chats, projects or settings:	A maior parte pode sair sem mexer nos seus chats, projetos ou configurações:
@@ -2107,7 +2107,7 @@ Add from file	Adicionar de arquivo
 Copy set	Copiar conjunto
 Share as .md	Compartilhar como .md
 Import .md or .txt	Importar .md ou .txt
-Support cl0udly	Apoiar o cl0udly
+Support halis	Apoiar o halis
 GitHub Sponsors, monthly or once	GitHub Sponsors, mensal ou uma vez
 Buy me a coffee	Me pague um café
 Ko-fi, card or PayPal	Ko-fi, cartão ou PayPal
@@ -2149,7 +2149,7 @@ Your projects and files	Seus projetos e arquivos
 Everything the agent made in your home folder	Tudo o que o agente fez na sua pasta pessoal
 The program and its provider packages	O programa e os pacotes dos provedores
 The system and what was installed into it	O sistema e o que foi instalado nele
-See what takes space and clear it in one tap. cl0udly tells you when it grows past 3 GB	Veja o que ocupa espaço e limpe com um toque. O cl0udly avisa quando passar de 3 GB
+See what takes space and clear it in one tap. Halis tells you when it grows past 3 GB	Veja o que ocupa espaço e limpe com um toque. O halis avisa quando passar de 3 GB
 Back follows your finger	Voltar segue o seu dedo
 Swipe back and the screen moves with you, the previous one shows underneath	Deslize para voltar e a tela acompanha, a anterior aparece por baixo
 A new side menu	Um novo menu lateral
@@ -2235,8 +2235,8 @@ Unlock to see the API keys you entered	Desbloqueie para ver as chaves de API que
 Set a screen lock on the phone first: the keys open only behind it	Defina um bloqueio de tela primeiro: as chaves só abrem por trás dele
 Read your clipboard	Ler sua área de transferência
 The agent wants to see what you copied last.	O agente quer ver o que você copiou por último.
-Translate cl0udly into	Traduza o cl0udly para
-cl0udly closed unexpectedly	O cl0udly fechou inesperadamente
+Translate Halis into	Traduza o halis para
+Halis closed unexpectedly	O halis fechou inesperadamente
 Send report	Enviar relatório
 Last time the app closed because of an error. A report with the error and phone details helps fix it. You'll see it on GitHub before sending.	Da última vez o app fechou por causa de um erro. Um relatório com o erro e os dados do celular ajuda a corrigir. Você vai ver tudo no GitHub antes de enviar.
 Send to GitHub	Enviar ao GitHub
@@ -2287,7 +2287,7 @@ With a keyboard connected. Settings, Enter key changes it	Com um teclado conecta
 The server restarting while it was busy, Stop that took seconds, signing in to OpenCode that never finished, long commands cut off after two minutes, Storage counting for minutes, a crash in the memory graph	O servidor reiniciando enquanto estava ocupado, Parar que levava segundos, login no OpenCode que nunca terminava, comandos longos cortados após dois minutos, Armazenamento contando por minutos, uma falha no grafo da memória
 Attached	Anexo
 A scheduled task didn't run	Uma tarefa agendada não rodou
-Open cl0udly and try again	Abra o cl0udly e tente de novo
+Open Halis and try again	Abra o halis e tente de novo
 Version	Versão
 No server in the middle	Sem servidor no meio
 Where to find us	Onde nos encontrar
@@ -2297,7 +2297,7 @@ Find in chat	Buscar no chat
 Nothing	Nada
 Couldn't save the chat	Não foi possível salvar o chat
 Chats, files and keys are kept on this phone. A message goes straight to the provider of the model you picked. We see none of it.	Chats, arquivos e chaves ficam neste celular. A mensagem vai direto ao provedor do modelo que você escolheu. Não vemos nada disso.
-cl0udly is free software under the GNU GPL, version 3 or later. It comes with no warranty. An unofficial client for OpenCode (MIT). It carries proot and libtalloc from the Termux packages (GPL-2.0, LGPL-3.0) and downloads Ubuntu Base 24.04 on the first run. The fonts Inter, Red Hat Display and JetBrains Mono are under the SIL Open Font License.	O cl0udly é software livre sob a GNU GPL, versão 3 ou posterior. Vem sem garantia. Cliente não oficial do OpenCode (MIT). Traz proot e libtalloc dos pacotes do Termux (GPL-2.0, LGPL-3.0) e baixa o Ubuntu Base 24.04 na primeira execução. As fontes Inter, Red Hat Display e JetBrains Mono estão sob a SIL Open Font License.
+Halis is free software under the GNU GPL, version 3 or later. It comes with no warranty. An unofficial client for OpenCode (MIT). It carries proot and libtalloc from the Termux packages (GPL-2.0, LGPL-3.0) and downloads Ubuntu Base 24.04 on the first run. The fonts Inter, Red Hat Display and JetBrains Mono are under the SIL Open Font License.	O halis é software livre sob a GNU GPL, versão 3 ou posterior. Vem sem garantia. Cliente não oficial do OpenCode (MIT). Traz proot e libtalloc dos pacotes do Termux (GPL-2.0, LGPL-3.0) e baixa o Ubuntu Base 24.04 na primeira execução. As fontes Inter, Red Hat Display e JetBrains Mono estão sob a SIL Open Font License.
 This phone can't open the picture	Este celular não consegue abrir a imagem
 OpenCode didn't start	O OpenCode não iniciou
 Nothing on this phone can open it	Nada neste celular consegue abrir isso
@@ -2333,7 +2333,7 @@ Writing a file	Escrevendo um arquivo
 Editing a file	Editando um arquivo
 Don't wrap lines	Não quebrar linhas
 Ask for a setting	Peça uma configuração
-"Make the text bigger", "turn on the dark theme": cl0udly changes its own settings, and the switch is right in the chat	"Aumente o texto", "ative o tema escuro": o cl0udly muda as próprias configurações, e o botão aparece no próprio chat
+"Make the text bigger", "turn on the dark theme": Halis changes its own settings, and the switch is right in the chat	"Aumente o texto", "ative o tema escuro": o halis muda as próprias configurações, e o botão aparece no próprio chat
 Watch it write	Veja como ele escreve
 A file appears line by line while the agent writes it. Code has clear colors, and tables fit the screen	O arquivo aparece linha por linha enquanto o agente escreve. O código tem cores claras, e as tabelas cabem na tela
 Loading the skill	Carregando a skill
@@ -2347,10 +2347,10 @@ Empty answer from the server	Resposta vazia do servidor
 The server is taking too long to answer	O servidor está demorando demais para responder
 Suggest what to do next	Sugerir o próximo passo
 In the input, when a piece of work is done	No campo de texto, quando um trabalho termina
-Turn on Autostart for cl0udly, or this phone stops it in the background	Ative o início automático do cl0udly, ou o celular vai pará-lo em segundo plano
+Turn on Autostart for Halis, or this phone stops it in the background	Ative o início automático do halis, ou o celular vai pará-lo em segundo plano
 Autostart	Início automático
-This phone has a switch of its own that stops apps in the background. Turn it on for cl0udly	Este celular tem uma chave própria que para apps em segundo plano. Ative-a para o cl0udly
-This phone stops apps by itself. Turn the switch on for cl0udly	Este celular para apps sozinho. Ative a chave para o cl0udly
+This phone has a switch of its own that stops apps in the background. Turn it on for Halis	Este celular tem uma chave própria que para apps em segundo plano. Ative-a para o halis
+This phone stops apps by itself. Turn the switch on for Halis	Este celular para apps sozinho. Ative a chave para o halis
 Reload	Recarregar
 Publish on the web	Publicar na web
 Something broke on this page	Algo quebrou nesta página
@@ -2381,7 +2381,7 @@ The phone ran out of space. Download caches are cleared, the server starts again
 There is a newer version, and it may already have the fix.	Há uma versão mais nova, e ela talvez já tenha a correção.
 The model isn't answering, switched to GitHub Copilot	O modelo não está respondendo, mudei para o GitHub Copilot
 It fixes itself	Ele se conserta sozinho
-When a mistake in the settings, a broken file or a full phone stops the server, cl0udly finds the cause, repairs it and starts again. Your chats and files stay	Quando um erro nas configurações, um arquivo com defeito ou a falta de espaço para o servidor, o cl0udly acha a causa, conserta e inicia de novo. Suas conversas e arquivos ficam
+When a mistake in the settings, a broken file or a full phone stops the server, Halis finds the cause, repairs it and starts again. Your chats and files stay	Quando um erro nas configurações, um arquivo com defeito ou a falta de espaço para o servidor, o halis acha a causa, conserta e inicia de novo. Suas conversas e arquivos ficam
 Free models step in for each other	Modelos gratuitos se revezam
 When one runs out or doesn't answer, the next one goes on from the same place	Quando um chega ao limite ou não responde, o próximo continua do mesmo ponto
 Ask it to add things	Peça para adicionar
@@ -2392,11 +2392,11 @@ A crash while the server was still starting. If the app does close, it opens aga
 Starts faster	Inicia mais rápido
 Your chats and models are there as soon as the app opens, and the server is ready sooner. A start that hangs is caught within a minute	Suas conversas e modelos aparecem assim que o app abre, e o servidor fica pronto antes. Um início travado é percebido em um minuto
 Add to home screen	Pôr na tela inicial
-Ask cl0udly for a widget	Peça um widget ao cl0udly
+Ask Halis for a widget	Peça um widget ao halis
 Ask for a widget	Pedir um widget
 Change my widget	Mude meu widget
 Delete this widget?	Excluir este widget?
-Hold an empty spot on your home screen, tap Widgets and pick cl0udly there	Segure um espaço vazio na tela inicial, toque em Widgets e escolha o cl0udly
+Hold an empty spot on your home screen, tap Widgets and pick halis there	Segure um espaço vazio na tela inicial, toque em Widgets e escolha o halis
 Home screen widget	Widget da tela inicial
 If it is on your home screen, its spot there becomes empty.	Se ele estiver na tela inicial, o lugar dele lá fica vazio.
 Make me a home screen widget: 	Faça um widget para minha tela inicial: 
@@ -2415,5 +2415,5 @@ Ask for a pack	Pedir um pacote
 Make me a pack of home screen widgets in one style: 	Faça um pacote de widgets para a tela inicial no mesmo estilo: 
 Show another widget here	Mostrar outro widget aqui
 Widget	Widget
-Open cl0udly	Abrir o cl0udly
+Open Halis	Abrir o halis
 Your widgets	Seus widgets

@@ -98,7 +98,7 @@ Skills are folders in $DIR, one per skill, each with a SKILL.md:
     fun seedBuiltin() {
         val a = Graph.app.assets
         // the ones copied before: deleted by the user, they don't come back
-        val seen = File(dir(), ".cl0udly-builtin-seen").also { dir().mkdirs() }
+        val seen = File(dir(), ".halis-builtin-seen").also { dir().mkdirs() }
         val had = runCatching { seen.readLines().toSet() }.getOrDefault(emptySet())
         var wrote = false
         a.list("skills").orEmpty().forEach { name ->
@@ -106,7 +106,7 @@ Skills are folders in $DIR, one per skill, each with a SKILL.md:
             val text = runCatching { a.open("skills/$name/SKILL.md").bufferedReader().use { it.readText() } }.getOrNull() ?: return@forEach
             val d = File(dir(), name)
             val md = File(d, "SKILL.md")
-            val mark = File(d, ".cl0udly-builtin")
+            val mark = File(d, ".halis-builtin")
             val untouched = md.isFile && mark.isFile && mark.readText().trim() == md.readText().hashCode().toString()
             if (md.exists() && !untouched) return@forEach
             if (untouched && md.readText() == text) return@forEach

@@ -40,7 +40,7 @@ class ChatTextTest {
 
             > Attached: log.png
 
-            ## cl0udly
+            ## halis
 
             > `./gradlew build`
             > Edited: /root/a.kt

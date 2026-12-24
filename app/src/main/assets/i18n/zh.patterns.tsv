@@ -155,7 +155,7 @@ Petted (\d+) times?, best rally (\d+)	被摸了 $1 次，最长对打回合 $2
 Project notes, (\d+)	项目笔记，$1 条
 Add a fact to (.+)	向 $1 添加一条记忆
 YOU, (.+)	你，$1
-(cl0udly|OpenCode) can make mistakes\. Check important changes\.	$1 可能会犯错，重要改动记得检查。
+(halis|OpenCode) can make mistakes\. Check important changes\.	$1 可能会犯错，重要改动记得检查。
 Patch, (\d+) files	补丁，$1 个文件
 Profile (.+) is on	配置方案 $1 已开启
 Running, OpenCode (\S+)	运行中，OpenCode $1

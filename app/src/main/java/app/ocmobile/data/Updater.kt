@@ -31,11 +31,11 @@ import java.io.File
 import java.util.concurrent.TimeUnit
 
 /**
- * Updates from GitHub releases: every few hours it checks mistqkw/cl0udly-mobile,
+ * Updates from GitHub releases: every few hours it checks kliohy998-hash/cl0udly-halis,
  * compares the version with the installed one, downloads the APK on "Install" and hands it to the system installer.
  */
 object Updater {
-    const val REPO = "mistqkw/cl0udly-mobile"
+    const val REPO = "kliohy998-hash/cl0udly-halis"
     private const val EVERY_MS = 60 * 60 * 1000L
 
     data class Release(val tag: String, val name: String, val notes: String, val apkUrl: String, val size: Long, val page: String)
@@ -104,7 +104,7 @@ object Updater {
 
     /**
      * The releases feed is a plain page with no such limit. It has no file list, so the APK is the one the
-     * release workflow names "cl0udly-mobile-<tag>.apk", and the notes are shown without formatting.
+     * release workflow names "halis-<tag>.apk", and the notes are shown without formatting.
      */
     private fun fromFeed(): Release? {
         if (android.os.Build.SUPPORTED_64_BIT_ABIS.isEmpty()) return null
@@ -121,7 +121,7 @@ object Updater {
             Release(
                 tag = tag, name = unescape(title).ifBlank { tag },
                 notes = unescape(unescape(notes).replace("<li>", "- ").replace(Regex("<[^>]+>"), "")).replace(Regex("\n{3,}"), "\n\n").trim(),
-                apkUrl = "https://github.com/$REPO/releases/download/$tag/cl0udly-mobile-$tag.apk", size = 0,
+                apkUrl = "https://github.com/$REPO/releases/download/$tag/halis-$tag.apk", size = 0,
                 page = "https://github.com/$REPO/releases/tag/$tag",
             )
         }.maxWithOrNull { a, b -> compare(a.tag, b.tag) }

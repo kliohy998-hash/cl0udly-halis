@@ -401,7 +401,7 @@ object Widgets {
     }
 
     private fun none(place: Int) = RemoteViews(ctx.packageName, R.layout.widget_none).apply {
-        setTextViewText(R.id.widget_text, I18n.t("Ask cl0udly for a widget")); setOnClickPendingIntent(android.R.id.background, app("", place))
+        setTextViewText(R.id.widget_text, I18n.t("Ask Halis for a widget")); setOnClickPendingIntent(android.R.id.background, app("", place))
     }
 
     /** The picture from the chat, when the page can't be drawn right now. */

@@ -248,7 +248,7 @@ internal fun WelcomeStep() {
                     cue = 0,
                 )
                 Spacer(Modifier.height(26.dp))
-                WordsIn("Hi, I'm cl0udly", shown)
+                WordsIn("Hi, I'm Halis", shown)
                 Spacer(Modifier.height(10.dp))
                 Appear(shown, 3) { Txt("An agent that writes and runs code, right on this phone.", size = 18.sp, color = c.textDim, lineHeight = 25.sp) }
                 Spacer(Modifier.height(24.dp))
@@ -396,7 +396,7 @@ private fun AccessStep() {
                 @Suppress("BatteryLife")
                 ctx.openIn(Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, Uri.parse("package:${ctx.packageName}")).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
             }
-            if (remember { app.ocmobile.runtime.Vendor.has(ctx) }) Access(Ic.Refresh, "Autostart", "This phone stops apps by itself. Turn the switch on for cl0udly", prefs.autostartAsked) { prefs.autostartAsked = true; app.ocmobile.runtime.Vendor.open(ctx) }
+            if (remember { app.ocmobile.runtime.Vendor.has(ctx) }) Access(Ic.Refresh, "Autostart", "This phone stops apps by itself. Turn the switch on for Halis", prefs.autostartAsked) { prefs.autostartAsked = true; app.ocmobile.runtime.Vendor.open(ctx) }
             Access(Ic.Mic, "Microphone", "Dictation", has(Manifest.permission.RECORD_AUDIO)) { ask.launch(arrayOf(Manifest.permission.RECORD_AUDIO)) }
             Row(
                 Modifier.fillMaxWidth().clip(Oc.round(18.dp)).background(c.surface).border(1.dp, c.border, Oc.round(18.dp)).padding(16.dp),

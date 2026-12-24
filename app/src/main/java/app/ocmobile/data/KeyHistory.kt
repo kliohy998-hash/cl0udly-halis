@@ -27,7 +27,7 @@ import javax.crypto.spec.GCMParameterSpec
 object KeyHistory {
     class Saved(val provider: String, val key: String, val at: Long)
 
-    private const val ALIAS = "cl0udly-key-history"
+    private const val ALIAS = "halis-key-history"
     private val file get() = File(Graph.app.noBackupFilesDir, "key-history.bin")
 
     private fun secret(): SecretKey {

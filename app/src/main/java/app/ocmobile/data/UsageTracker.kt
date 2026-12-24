@@ -122,7 +122,7 @@ class UsageTracker(
         Graph.scope.launch(Dispatchers.IO) {
             val auth = runCatching { OcJson.parseToJsonElement(Graph.paths.host("/root/.local/share/opencode/auth.json").readText()) as JsonObject }.getOrNull() ?: return@launch
             fun get(url: String, vararg headers: Pair<String, String>): JsonObject? = runCatching {
-                val req = okhttp3.Request.Builder().url(url).header("User-Agent", "cl0udly").apply { headers.forEach { (k, v) -> header(k, v) } }.build()
+                val req = okhttp3.Request.Builder().url(url).header("User-Agent", "halis").apply { headers.forEach { (k, v) -> header(k, v) } }.build()
                 api.http.newCall(req).execute().use { if (it.isSuccessful) it.body?.string() else null }?.let { OcJson.parseToJsonElement(it) as? JsonObject }
             }.getOrNull()
             fun iso(t: String?) = t?.let { runCatching { java.time.Instant.parse(it).toEpochMilli() }.getOrNull() }

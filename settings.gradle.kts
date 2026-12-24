@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "opencode-mobile"
+rootProject.name = "halis"
 include(":app")

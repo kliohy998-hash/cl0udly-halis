@@ -219,8 +219,8 @@ fun ComposerHost(
     // in Messenger/Hairline/Cards/Notebook the send button is colored too; in ChatGPT/Kimi it's white, like the originals
     val readyCol = if (Oc.look.compact) null else sendCol
     var focused by remember { mutableStateOf(false) }
-    // cl0udly: a hairline that darkens a little while you type, no glow
-    // cl0udly: the keyboard going away (back, swipe) ends typing, so a short draft folds back into one line
+    // halis: a hairline that darkens a little while you type, no glow
+    // halis: the keyboard going away (back, swipe) ends typing, so a short draft folds back into one line
     if (look == "cloud") {
         val focusManager = androidx.compose.ui.platform.LocalFocusManager.current
         val imeUp = app.ocmobile.ui.theme.rememberImeUp()
@@ -238,7 +238,7 @@ fun ComposerHost(
     val fieldFocus = remember { androidx.compose.ui.focus.FocusRequester() }
     val cloudEdge by animateColorAsState(if (focused && almost) c.text else c.textDim.copy(alpha = 0.6f), tween(Mo.SMALL, easing = Mo.Out), label = "edge")
 
-    // cl0udly: one line while idle, Claude's card while typing. One progress drives the layout inside and the
+    // halis: one line while idle, Claude's card while typing. One progress drives the layout inside and the
     // corners outside (a half circle of the 62dp line easing to the card's 24dp)
     val cloudFill = androidx.compose.ui.graphics.lerp(c.surface, c.surfaceHigh, 0.5f)
     // it opens with the keyboard, as Claude's does: a tap first only focuses, the card grows as the keyboard
@@ -305,11 +305,11 @@ fun ComposerHost(
     Column(modifier) {
     SlashMenu(state, nav)
     if (look == "cloud") Perch(offered != null && !busy && !dict.active && !dashed) { if (suggestions.size > 1) { haptic(); offer = (offer + 1) % suggestions.size } }
-    // skills and commands in the text in the accent color (dim blue in cl0udly)
+    // skills and commands in the text in the accent color (dim blue in halis)
     val known by Graph.catalog.commands.collectAsState()
     val names = remember(known) { known.map { it.name }.toSet() }
     val skillColors = remember(names, c.accent) { SkillHighlight(names, c.accent) }
-    // cl0udly's input is Claude's to the pixel: laid out at the phone's own density and font size, not scaled by
+    // halis's input is Claude's to the pixel: laid out at the phone's own density and font size, not scaled by
     // the app's Display size and Text size (those made it a tenth larger than Claude's next to it)
     val screen = LocalContext.current.resources.displayMetrics
     val config = androidx.compose.ui.platform.LocalConfiguration.current
@@ -335,7 +335,7 @@ fun ComposerHost(
             // winter: frost runs round the edge while the agent works
             .frostEdge(busy && !dashed && !Oc.terminal, if (look == "cloud") (if (open) 24.dp else 31.dp) else if (compact) (if (look.kimiLike) 34.dp else 28.dp) else 30.dp),
     ) {
-        // the cl0udly input does not animate its size (typing would lag), so the strip does: on send it folds
+        // the halis input does not animate its size (typing would lag), so the strip does: on send it folds
         // away instead of snapping, and the chat behind does not jump by its height
         Box(Modifier.fillMaxWidth().then(if (look == "cloud") Modifier.animateContentSize(tween(Mo.SMALL, easing = Mo.Out)) else Modifier)) {
             if (state.attachments.isNotEmpty()) {
@@ -829,7 +829,7 @@ fun ModelSheet(start: String = "main", onTeam: (() -> Unit)? = null, onDismiss: 
 }
 
 /**
- * cl0udly input, laid out like the Claude app (measured off its screen at 1080px, 2.625 per dp).
+ * halis input, laid out like the Claude app (measured off its screen at 1080px, 2.625 per dp).
  * One line, 62dp: +, the text, mic, send, 11dp in from every edge. Typing, a card: the text on top, under it
  * + on the left, mic and send on the right, 8.75dp from the edges.
  *
@@ -898,7 +898,7 @@ private val MORPH_EASE = androidx.compose.animation.core.CubicBezierEasing(0.05f
 private val CLOUD_TEXT = 18.sp
 
 /**
- * cl0udly's send button. Idle: an ink circle with the arrow. While the agent works it is a quiet circle with a
+ * halis's send button. Idle: an ink circle with the arrow. While the agent works it is a quiet circle with a
  * rounded square to stop; the work itself shows as the frost running round the input.
  */
 @Composable

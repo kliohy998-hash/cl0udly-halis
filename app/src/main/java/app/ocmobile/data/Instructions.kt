@@ -56,6 +56,6 @@ object Instructions {
         "The user's own instructions for every reply (from their settings, their choice):\n" + it.text.trim() // i18n-ignore
     }
 
-    /** cl0udly's own character is left out while a set is active and "Instead of cl0udly's character" is on. */
+    /** halis's own character is left out while a set is active and "Instead of Halis's character" is on. */
     fun replacesPersona() = Graph.prefs.instructionsReplacePersona && active() != null
 }

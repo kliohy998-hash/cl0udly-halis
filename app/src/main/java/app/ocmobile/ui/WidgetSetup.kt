@@ -70,7 +70,7 @@ fun WidgetSetupScreen(place: Int, widget: String?, onClose: () -> Unit, onApp: (
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).navigationBarsPadding().padding(horizontal = 16.dp).padding(bottom = 32.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             if (w == null) {
                 EmptyState(Ic.Sections, "No widgets yet", "Say what you want on your home screen: the weather, a habit to tick off, days until something. The agent makes it.")
-                Pill("Open cl0udly", onApp)
+                Pill("Open Halis", onApp)
                 return@Column
             }
             WidgetTile(w, w.size, fresh = false)

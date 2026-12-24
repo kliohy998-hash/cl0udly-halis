@@ -11,7 +11,7 @@ import java.io.File
  * change a word rewrites the file, and the app picks that up too.
  */
 object LangMaker {
-    const val DIR = "/root/.config/cl0udly/i18n"
+    const val DIR = "/root/.config/halis/i18n"
     private val store get() = File(Graph.app.filesDir, "i18n")
 
     /** The agent can write only into the Ubuntu files on this phone. */
@@ -76,18 +76,18 @@ object LangMaker {
         if (changed) { load(); I18n.reload() }
     }
 
-    /** Opens a new chat in [DIR] with "Translate cl0udly into " typed. */
+    /** Opens a new chat in [DIR] with "Translate Halis into " typed. */
     suspend fun startChat(): String {
         kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { prepare() }
         val id = Graph.chats.createSession(DIR).id
-        Graph.chats.draft(id, I18n.t("Translate cl0udly into") + " ")
+        Graph.chats.draft(id, I18n.t("Translate Halis into") + " ")
         return id
     }
 
     private val RULES = """
-        # Translating the cl0udly app
+        # Translating the Halis app
 
-        The user wants the cl0udly app (an Android client for OpenCode) in their language. The app is written in
+        The user wants the Halis app (an Android client for OpenCode) in their language. The app is written in
         English. In this folder:
 
         - `example-ru.tsv`: every text of the app, one per line: the English, a TAB, the same in Russian.
@@ -113,7 +113,7 @@ object LangMaker {
 
         - Short, like the English: buttons and menus are small.
         - Plain everyday words, as in a good phone app. Address the user the way phone apps in that language do.
-        - Keep `\n`, `$1`, `%s`, `cl0udly`, `OpenCode`, `GitHub`, model and company names, file paths and code as they are.
+        - Keep `\n`, `$1`, `%s`, `halis`, `OpenCode`, `GitHub`, model and company names, file paths and code as they are.
         - Never a TAB inside a translation, never an empty translation.
 
         ## After

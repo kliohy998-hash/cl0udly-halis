@@ -85,7 +85,7 @@ import java.io.File
 /**
  * Where the space went, like the storage page of a phone: one number, a bar split by what takes it, then each
  * part with a Clear button when it can go without losing what you'd miss, and your biggest folders. People
- * had cl0udly at 10 to 20 GB without knowing why; the old dialog only showed three lumps.
+ * had halis at 10 to 20 GB without knowing why; the old dialog only showed three lumps.
  */
 @Composable
 fun StorageScreen(nav: Nav) {
@@ -235,7 +235,7 @@ private fun SpaceBar(m: SpaceMap) {
     }
 }
 
-/** The card after an update or once a week when cl0udly takes more than 3 GB: the top parts and a way in. */
+/** The card after an update or once a week when halis takes more than 3 GB: the top parts and a way in. */
 @Composable
 fun StorageOffer(nav: Nav) {
     val c = Oc.c
@@ -262,7 +262,7 @@ fun StorageOffer(nav: Nav) {
         done += key; busy = null
     }
     val parts = (first.parts.filter { it.clearable && it.key != "uploads" && it.bytes > 20_000_000 }).map { it.key }
-    OcDialog(app.ocmobile.data.I18n.t("cl0udly takes") + " " + size(map.total), { close() }, "Done", { close() }, dismissText = "Not now") {
+    OcDialog(app.ocmobile.data.I18n.t("Halis takes") + " " + size(map.total), { close() }, "Done", { close() }, dismissText = "Not now") {
         Column {
             if (parts.isEmpty()) Txt("Nothing here can go without losing what you'd miss.", size = 15.sp, color = c.textDim, lineHeight = 21.sp)
             parts.forEach { key ->

@@ -139,7 +139,7 @@ private const val INJECT = """
         tries.confirm++;
         if (!input.value) {
           var setter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value').set;
-          setter.call(input, 'cl0udly'); input.dispatchEvent(new Event('input', { bubbles: true }));
+          setter.call(input, 'halis'); input.dispatchEvent(new Event('input', { bubbles: true }));
         }
         setTimeout(function(){
           var form = input.closest('form');

@@ -34,7 +34,7 @@ import app.ocmobile.ui.theme.Oc
 
 /** The games in the mascot's room: id, name and one line on what you do. */
 internal val GAME_CARDS = listOf(
-    Triple("chess", "Chess", "Play against cl0udly or an AI model"),
+    Triple("chess", "Chess", "Play against Halis or an AI model"),
     Triple("pong", "Ping-pong", "Rally the ball against the cloud"),
 )
 

@@ -190,12 +190,12 @@ private fun WhatsNewHost() {
         return WhatsNewPage(v, f) { WhatsNewUi.open = false }
     }
     if (!p.onboarded || p.seenVersion == now) return
-    // the old cl0udly look gets the old card that offers the new design; everyone else the full page
+    // the old halis look gets the old card that offers the new design; everyone else the full page
     val features = WhatsNewFeatures.byVersion[now]
     if (features != null && !(p.seenVersion.isNotEmpty() && !p.designOffered)) return WhatsNewPage(now, features) { p.seenVersion = now }
     val lines = WhatsNew.notes[now]
     if (lines.isNullOrEmpty()) { LaunchedEffect(now) { p.seenVersion = now }; return }
-    // someone who had the old cl0udly keeps it until they say "Try it" on the card
+    // someone who had the old halis keeps it until they say "Try it" on the card
     val offer = p.seenVersion.isNotEmpty() && !p.designOffered && now.startsWith("0.0.3")
     LaunchedEffect(offer) { if (offer && p.edition == "cloud") p.cloudStyle = "classic" }
     UpdateCard(now, lines, offer) { p.designOffered = true; p.seenVersion = now }
@@ -226,7 +226,7 @@ object WhatsNew {
             "A task cut off by a stopped server can continue by itself (Server settings)",
         ),
         "0.0.3 beta-1" to listOf(
-            "A new look in the almost style: paper colors, bigger menus and settings, calm animations",
+            "A new look in the new style: paper colors, bigger menus and settings, calm animations",
             "Charts and pictures right in a reply: ask for a graph or a drawing",
             "Long replies split into cards at each heading, toggle it in the chat's menu",
             "The agent's question pops up like in Claude, with a mic for your own answer",

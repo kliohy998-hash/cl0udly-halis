@@ -20,7 +20,7 @@ object ChatExport {
      * Your messages and the replies in order, a heading for each side with its time; what the agent ran and changed
      * stands as short quoted lines, without the output. Thinking and the app's own hidden notes stay out.
      */
-    fun markdown(title: String, list: List<MessageWithParts>, you: String = "You", agent: String = "cl0udly", attached: String = "Attached", edited: String = "Edited"): String = buildString {
+    fun markdown(title: String, list: List<MessageWithParts>, you: String = "You", agent: String = "Halis", attached: String = "Attached", edited: String = "Edited"): String = buildString {
         append("# ").append(title.ifBlank { "Chat" }).append("\n")
         val time = SimpleDateFormat("yyyy-MM-dd HH:mm", Locale.US)
         var side: String? = null
@@ -66,6 +66,6 @@ object ChatExport {
         val title = s?.displayTitle.orEmpty()
         val dir = File(ctx.cacheDir, "view/chat").apply { deleteRecursively(); mkdirs() }
         val name = title.replace(Regex("[^\\p{L}\\p{N} ._-]+"), " ").replace(Regex("\\s+"), " ").trim(' ', '.').take(60).ifBlank { "chat" }
-        File(dir, "$name.md").apply { writeText(markdown(title, list, I18n.t("You"), if (Persona.on) "cl0udly" else "OpenCode", I18n.t("Attached"), I18n.t("Edited").trim())) }
+        File(dir, "$name.md").apply { writeText(markdown(title, list, I18n.t("You"), if (Persona.on) "Halis" else "OpenCode", I18n.t("Attached"), I18n.t("Edited").trim())) }
     }
 }

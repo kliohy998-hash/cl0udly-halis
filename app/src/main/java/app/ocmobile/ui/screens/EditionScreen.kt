@@ -80,7 +80,7 @@ fun EditionScreen(nav: Nav) {
                     if (row.size == 1) Spacer(Modifier.weight(1f))
                 }
             }
-            // cl0udly has two designs under one look: the new paper one and the classic night sky with pixel clouds
+            // halis has two designs under one look: the new paper one and the classic night sky with pixel clouds
             if (Graph.prefs.edition == "cloud") {
                 Row(
                     Modifier.fillMaxWidth().clip(RoundedCornerShape(50)).border(1.dp, c.border, RoundedCornerShape(50)).padding(4.dp),

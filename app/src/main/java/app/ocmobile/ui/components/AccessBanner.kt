@@ -59,7 +59,7 @@ fun AccessBanner() {
     val text = when {
         !battery && !notif -> "Allow background work and notifications so tasks don't stop"
         !battery -> "Allow background work so long tasks don't stop"
-        notif -> "Turn on Autostart for cl0udly, or this phone stops it in the background"
+        notif -> "Turn on Autostart for Halis, or this phone stops it in the background"
         else -> "Turn on notifications for answers and Allow / Deny"
     }
     Row(
