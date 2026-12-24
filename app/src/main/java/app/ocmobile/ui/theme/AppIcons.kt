@@ -13,10 +13,10 @@ object AppIcons {
     // only halis's own: plain on black and on white, and the winter pair, which is picked by hand and never switched to by itself
     val all = listOf(
         // the alias everyone starts with shows the plain cloud; "cloud_dark" is the winter one (the ids stay, the pictures swapped)
-        AppIcon("look_cloud", "Halis", "app.halis.cl0udly.IconLookCloud", Color(0xFF000000), R.drawable.ic_fg_look_cloud),
-        AppIcon("cloud_light", "Halis, light", "app.halis.cl0udly.IconCloudLight", Color(0xFFF4F5F7), R.drawable.ic_fg_cloud_light),
-        AppIcon("cloud_dark", "Halis, winter", "app.halis.cl0udly.IconCloudDark", Color(0xFF000000), R.drawable.ic_fg_look_cloud_winter),
-        AppIcon("cloud_light_winter", "Halis, winter light", "app.halis.cl0udly.IconCloudLightWinter", Color(0xFFF4F5F7), R.drawable.ic_fg_cloud_light_winter),
+        AppIcon("look_cloud", "Halis", "app.ocmobile.IconLookCloud", Color(0xFF000000), R.drawable.ic_fg_look_cloud),
+        AppIcon("cloud_light", "Halis, light", "app.ocmobile.IconCloudLight", Color(0xFFF4F5F7), R.drawable.ic_fg_cloud_light),
+        AppIcon("cloud_dark", "Halis, winter", "app.ocmobile.IconCloudDark", Color(0xFF000000), R.drawable.ic_fg_look_cloud_winter),
+        AppIcon("cloud_light_winter", "Halis, winter light", "app.ocmobile.IconCloudLightWinter", Color(0xFFF4F5F7), R.drawable.ic_fg_cloud_light_winter),
     )
 
     /**
@@ -31,7 +31,7 @@ object AppIcons {
     private val gone = listOf(
         "Terracotta", "Classic", "Blue", "Cream", "CreamBlue", "Graphite", "Green", "Mustard", "Pink", "Teal", "Violet",
         "LookClaude", "LookTerminal", "LookDesktop", "LookHairline", "LookChatgpt", "LookKimi", "LookNotebook",
-    ).map { "app.halis.cl0udly.Icon$it" }
+    ).map { "app.ocmobile.Icon$it" }
 
     /** Enables the chosen alias and disables the rest; the app doesn't restart. */
     fun apply(ctx: Context, id: String) {
